@@ -4,7 +4,8 @@ import Hero from "@/components/Hero";
 import Icon from "@/components/Icon";
 import QuoteCard from "@/components/QuoteCard";
 import { AreaDirectory } from "@/components/sections";
-import { Breadcrumbs, SectionHeading } from "@/components/ui";
+import { Breadcrumbs, JsonLd, SectionHeading } from "@/components/ui";
+import { pageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 import { business } from "@/lib/site";
 
@@ -23,6 +24,7 @@ const methods = [
 export default function ContactPage() {
   return (
     <>
+      <JsonLd data={pageSchema("ContactPage", "Contact Ironmark Carpet Cleaning", "/contact")} />
       <Hero
         trust={false}
         breadcrumbs={<Breadcrumbs crumbs={[{ name: "Contact", path: "/contact" }]} />}
@@ -44,7 +46,7 @@ export default function ContactPage() {
           ))}
         </ul>
         <p className="mt-6 max-w-lg leading-relaxed text-brand-silver/80">
-          Our address is <strong className="text-white">{business.address.full}</strong>. We are a mobile service and clean at your home, so please call before stopping by. Ready to pick a date?{" "}
+          Our address is <a href={business.mapsUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-white underline underline-offset-4">{business.address.full}<span className="sr-only"> (opens Google Maps in a new tab)</span></a>. We are a mobile service and clean at your home, so please call before stopping by. Ready to pick a date?{" "}
           <Link href="/book-online" className="font-semibold text-brand-blue-light underline underline-offset-4">Book online</Link>.
         </p>
       </Hero>

@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Hero from "@/components/Hero";
 import { Process } from "@/components/sections";
-import { Breadcrumbs, CheckList, CtaButtons, FinalCta, SectionHeading, TextLink } from "@/components/ui";
+import { Breadcrumbs, CheckList, CtaButtons, FinalCta, JsonLd, SectionHeading, TextLink } from "@/components/ui";
+import { pageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 import { business } from "@/lib/site";
 
@@ -24,6 +25,7 @@ const facts = [
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={pageSchema("AboutPage", "About Ironmark Carpet Cleaning", "/about")} />
       <Hero
         compact
         breadcrumbs={<Breadcrumbs crumbs={[{ name: "About", path: "/about" }]} />}

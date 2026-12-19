@@ -13,7 +13,7 @@ export function HeaderLogo() {
         <Image src="/images/logo-emblem.png" alt="" width={140} height={176} loading="eager" className="h-10 w-auto md:h-11" />
       </span>
       <span className="leading-none">
-        <span className="block font-heading text-lg font-extrabold tracking-tight text-white">Ironmark</span>
+        <span className="block font-heading text-lg font-extrabold tracking-tight text-white">Ironmark</span>{" "}
         <span className="mt-1 block text-[0.8125rem] font-semibold text-brand-blue-lighter">Carpet Cleaning</span>
       </span>
     </span>

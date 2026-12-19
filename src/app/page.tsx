@@ -4,10 +4,11 @@ import Hero from "@/components/Hero";
 import QuoteCard from "@/components/QuoteCard";
 import { PostCard, ServiceCard } from "@/components/cards";
 import { AreaDirectory, BeforeAfter, Equipment, PricingSection, Process, Reviews, Standard } from "@/components/sections";
-import { FinalCta, SectionHeading, TextLink } from "@/components/ui";
+import { FinalCta, JsonLd, SectionHeading, TextLink } from "@/components/ui";
 import { posts } from "@/content/blog";
 import { generalFaqs } from "@/content/faqs";
 import { services } from "@/content/services";
+import { faqSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -23,6 +24,7 @@ export const revalidate = 3600;
 export default function Home() {
   return (
     <>
+      <JsonLd data={faqSchema(generalFaqs)} />
       <Hero
         location="Hamilton, ON and Surrounding Areas"
         title="Professional Carpet and Upholstery Cleaning"

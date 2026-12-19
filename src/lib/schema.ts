@@ -35,6 +35,17 @@ export function localBusinessSchema() {
       postalCode: business.address.postalCode,
       addressCountry: business.address.country,
     },
+    geo: { "@type": "GeoCoordinates", ...business.geo },
+    hasMap: business.mapsUrl,
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      telephone: business.phoneE164,
+      email: business.email,
+      areaServed: "CA-ON",
+      availableLanguage: "English",
+    },
+    knowsAbout: services.map((s) => s.name),
     sameAs: [business.facebookUrl, business.instagramUrl, business.googleBusinessProfileUrl].filter(Boolean),
     areaServed: areas.map(place),
     hasOfferCatalog: {
@@ -56,6 +67,16 @@ export const websiteSchema = () => ({
   name: business.name,
   inLanguage: "en-CA",
   publisher: { "@id": BUSINESS_ID },
+});
+
+export const pageSchema = (type: "AboutPage" | "ContactPage", name: string, path: string) => ({
+  "@context": "https://schema.org",
+  "@type": type,
+  name,
+  url: absoluteUrl(path),
+  inLanguage: "en-CA",
+  isPartOf: { "@id": `${business.siteUrl}/#website` },
+  mainEntity: { "@id": BUSINESS_ID },
 });
 
 export const serviceSchema = (s: Service) => ({

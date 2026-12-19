@@ -19,8 +19,9 @@ npm run lint && npm run typecheck
 3. **Send a test request** from the live site and check that the lead email and the customer copy arrive.
 4. **Turnstile** (recommended before running ads): set both Turnstile keys.
 5. **Analytics:** set IDs in `.env`. Use *either* GTM *or* the direct GA4/Ads/Meta IDs, not both. `NEXT_PUBLIC_*` values are read at build time, so redeploy after changing them.
-6. **Search Console:** set `GOOGLE_SITE_VERIFICATION`, then submit `/sitemap.xml`.
-7. Have the Privacy Policy and Terms reviewed.
+6. **Search Console:** the verification tag is in `src/app/layout.tsx`; submit `/sitemap.xml`.
+7. After publishing new pages, run `npm run indexnow` to notify Bing and other IndexNow search engines.
+8. Have the Privacy Policy and Terms reviewed.
 
 ## Updating content
 

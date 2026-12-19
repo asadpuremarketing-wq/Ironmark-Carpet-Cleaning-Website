@@ -20,6 +20,8 @@ export const business = {
     country: "CA",
     full: "144 Pottruff Rd N, Hamilton, ON L8H 2M3",
   },
+  geo: { latitude: 43.2342, longitude: -79.7774 },
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=144+Pottruff+Rd+N%2C+Hamilton%2C+ON+L8H+2M3",
   instagramUrl: "https://www.instagram.com/ironmarkcarpetcleaning",
   facebookUrl: "https://www.facebook.com/ironmarkcarpetcleaning",
   /** Add the Google Business Profile URL once it is live; links and schema appear automatically. */

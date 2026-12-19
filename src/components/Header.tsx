@@ -54,7 +54,7 @@ export default function Header({ services, regions }: Props) {
     // backdrop-filter would trap the fixed-height mobile panel, so the bar is simply opaque.
     <header className="sticky top-0 z-50 border-b border-white/10 bg-navy-950">
       <div className="mx-auto flex h-[4.5rem] max-w-[1280px] items-center justify-between gap-4 px-5 sm:px-6 md:h-20">
-        <Link href="/" aria-label={`${business.name} home`} className="shrink-0 rounded-xl">
+        <Link href="/" className="shrink-0 rounded-xl">
           <HeaderLogo />
         </Link>
 
@@ -144,7 +144,11 @@ export default function Header({ services, regions }: Props) {
             <MobileLink href="/our-work" label="Our Work" />
             <MobileLink href="/blog" label="Blog" />
             <MobileLink href="/contact" label="Contact" />
-            <div className="mt-6 grid gap-3 sm:grid-cols-2">
+            <a href={business.phoneHref} className="mt-6 flex min-h-12 items-center justify-center gap-2 font-bold text-white">
+              <Icon name="phone" className="h-5 w-5 text-brand-blue-light" />
+              Call {business.phone}
+            </a>
+            <div className="mt-3 grid gap-3 sm:grid-cols-2">
               <Link href="/free-estimate" className="btn btn-primary">Free Estimate</Link>
               <Link href="/book-online" className="btn btn-outline">Book Online</Link>
             </div>

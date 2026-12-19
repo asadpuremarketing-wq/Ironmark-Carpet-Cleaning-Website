@@ -18,8 +18,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(business.siteUrl),
   title: { default: `${business.name} | ${business.tagline}`, template: `%s | ${business.name}` },
   applicationName: business.name,
+  other: { "geo.region": "CA-ON", "geo.placename": "Hamilton" },
   formatDetection: { telephone: false },
-  ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } } : {}),
+  verification: { google: "p7W1FcRE86akD0WGTx_paSpTONincl1qY6DHvcN4sh8" },
 };
 
 export const viewport: Viewport = { themeColor: "#050A14" };

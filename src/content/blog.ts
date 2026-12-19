@@ -506,6 +506,243 @@ export const posts: Post[] = [
     ],
     services: ["carpet-cleaning", "stair-cleaning"],
   },
+  {
+    slug: "carpet-stain-first-aid-guide",
+    title: "Carpet Stain First Aid: What to Do for 10 Common Spills",
+    metaTitle: "Carpet Stain First Aid for 10 Common Spills | Ironmark",
+    description:
+      "Coffee, wine, grease, ink, pet accidents and more: the right first step for each carpet stain, what to avoid, and when to stop and call a professional.",
+    category: "Stains",
+    published: "2026-12-19",
+    image: img.room,
+    answer:
+      "Lift off solids, then blot liquid with a clean white cloth, working from the outside in. Dab with cool water and blot again. Do not rub, do not use hot water, and test any product in a hidden spot first. Stop if colour starts coming off the carpet.",
+    sections: [
+      {
+        heading: "The first step for each stain",
+        blocks: [
+          {
+            type: "table",
+            head: ["Spill", "Do this first", "Avoid"],
+            rows: [
+              ["Coffee or tea", "Blot, dab with cool water, blot dry", "Hot water"],
+              ["Red wine", "Blot hard with white towels, then cool water", "Salt, white wine, coloured cleaners"],
+              ["Juice or pop", "Blot, then rinse lightly to remove the sugar", "Leaving it to dry sticky"],
+              ["Grease or oil", "Scrape, blot with a dry paper towel", "Water as a first step"],
+              ["Blood", "Blot with cold water only", "Warm or hot water, which can set it"],
+              ["Pet urine", "Press with dry towels, then a little cool water", "Steam and ammonia-based cleaners"],
+              ["Mud", "Let it dry fully, then vacuum", "Wiping it while wet"],
+              ["Ink", "Blot with a dry cloth and cover it", "Hairspray and rubbing"],
+              ["Candle wax", "Harden with an ice pack in a bag, then lift it off", "Pulling at the fibres"],
+              ["Nail polish", "Blot with a dry cloth and stop", "Acetone, which can dissolve some fibres"],
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Why blotting beats rubbing",
+        blocks: [
+          p("Rubbing spreads the spill sideways, pushes it deeper and roughens the yarn. The roughened patch reflects light differently, so it can look like a stain even after the colour is gone."),
+          p("Press straight down with your weight on the cloth. Move to a clean section each time, and keep going until very little transfers."),
+        ],
+      },
+      {
+        heading: "Three ways a small stain becomes a big one",
+        blocks: [
+          ul(
+            "Too much water. It carries the spill into the backing and pad, and the mark can rise again as it dries.",
+            "Too much detergent. What stays behind is sticky and attracts new dirt.",
+            "Mixing products. Some combinations are dangerous. Never mix bleach with vinegar, ammonia or any other cleaner."
+          ),
+          p("Wool needs extra care. Avoid strong alkaline, oxygen-based or enzyme cleaners unless the label says they are safe for wool."),
+        ],
+      },
+      {
+        heading: "When to stop and get help",
+        blocks: [
+          p("Stop if the carpet's own colour transfers to your cloth, if the mark keeps coming back, or if the spill has soaked through. Take a photo and write down what was spilled and what you used on it. That helps us choose a safe treatment."),
+          p("Some marks are permanent, including bleach, burns and many dyes. We assess stains before [carpet cleaning](/services/carpet-cleaning) and tell you what is realistic. For accidents, see [pet stain and odour treatment](/services/pet-stain-odour-removal)."),
+        ],
+      },
+    ],
+    services: ["carpet-cleaning", "pet-stain-odour-removal"],
+  },
+  {
+    slug: "upholstery-care-codes-explained",
+    title: "Upholstery Care Codes Explained: W, S, WS and X",
+    metaTitle: "Upholstery Care Codes Explained: W, S, WS, X | Ironmark",
+    description:
+      "What the W, S, WS and X codes on your couch tag mean, where to find the tag, and what each code says about cleaning your sofa or chairs safely.",
+    category: "Upholstery",
+    published: "2026-12-19",
+    image: img.upholstery,
+    answer:
+      "W means water-based cleaners are suitable. S means solvent-based cleaners only, with no water. WS means either can be used. X means vacuum or light brushing only. The code is usually on a tag under the seat cushions, and the fabric should still be tested in a hidden spot.",
+    sections: [
+      {
+        heading: "The four codes at a glance",
+        blocks: [
+          {
+            type: "table",
+            head: ["Code", "What it means", "For a small spill"],
+            rows: [
+              ["W", "Water-based cleaners are suitable", "Blot, then dab with a little cool water"],
+              ["S", "Solvent-based cleaners only", "Blot dry. Do not add water"],
+              ["WS", "Water-based or solvent-based cleaners", "Blot, then dab lightly with water"],
+              ["X", "Vacuum or brush only", "Blot dry and get advice"],
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Where to find the tag",
+        blocks: [
+          p("Lift the seat cushions and check the deck beneath them. If it is not there, look at the underside of the frame, the inside of a zipped cushion cover, or the back near the floor. On sectionals, the tag may be on only one piece."),
+          p("Do not confuse it with the label listing the filling materials. The cleaning code is normally a single letter, or the letters WS."),
+        ],
+      },
+      {
+        heading: "What the code does not tell you",
+        blocks: [
+          ul(
+            "Whether the dye is stable after years of sunlight.",
+            "Whether a fabric protector or home cleaner has been used.",
+            "Whether the trim, piping or buttons match the main fabric.",
+            "Whether the filling will dry quickly."
+          ),
+          p("That is why a hidden-area test comes before any proper clean, even on a fabric marked W."),
+        ],
+      },
+      {
+        heading: "No tag? Do this",
+        blocks: [
+          p("Search for the maker and model, or check your receipt. Until you know, treat the fabric as delicate and use dry blotting only. Send us photos of the piece and a close-up of the weave and we will tell you whether we think it is a candidate for [sofa cleaning](/services/sofa-couch-cleaning) or [upholstery cleaning](/services/upholstery-cleaning)."),
+          p("Thinking of cleaning it yourself? Read [professional upholstery cleaning vs. DIY](/blog/professional-vs-diy-upholstery-cleaning) first."),
+        ],
+      },
+    ],
+    services: ["upholstery-cleaning", "sofa-couch-cleaning"],
+  },
+  {
+    slug: "move-out-carpet-cleaning-ontario",
+    title: "Move-Out Carpet Cleaning in Ontario: A Guide for Tenants and Landlords",
+    metaTitle: "Move-Out Carpet Cleaning in Ontario: A Guide | Ironmark",
+    description:
+      "Who is responsible for carpet at the end of an Ontario tenancy, what counts as wear and tear, and how to plan cleaning around your move-out date.",
+    category: "Renting",
+    published: "2026-12-19",
+    image: img.stairs,
+    answer:
+      "In Ontario, tenants are responsible for ordinary cleanliness and for damage they or their guests cause, but not for normal wear and tear. Landlords can collect a deposit for the last month of rent, not a damage deposit. Clean after the furniture is out, allow at least a day to dry, and keep photos and the invoice.",
+    sections: [
+      {
+        heading: "Wear and tear, soil or damage?",
+        blocks: [
+          {
+            type: "table",
+            head: ["What you see", "Usually considered", "Will cleaning help?"],
+            rows: [
+              ["Flattened pile in a hallway", "Normal wear", "It looks fresher but stays flat"],
+              ["Dull, grey traffic lanes", "Soil", "Often, quite a lot"],
+              ["Dents from furniture", "Normal wear", "Sometimes"],
+              ["Burns, bleach marks or cuts", "Damage", "No"],
+              ["Pet urine", "Damage, in many cases", "Depends on the depth and age"],
+            ],
+          },
+          p("These are general examples, not legal advice. The Landlord and Tenant Board decides disputes, and every case depends on its facts."),
+        ],
+      },
+      {
+        heading: "Checklist for tenants",
+        blocks: [
+          ol(
+            "Read your lease and compare the rooms with your move-in photos.",
+            "Ask your landlord in writing what they expect.",
+            "Move the furniture out and vacuum thoroughly.",
+            "Have the carpet cleaned at least a day before you return the keys.",
+            "Take dated photos once it is dry, and keep the itemized invoice."
+          ),
+        ],
+      },
+      {
+        heading: "Checklist for landlords and property managers",
+        blocks: [
+          ol(
+            "Walk through the empty unit while the carpet is dry, and photograph each room.",
+            "Separate what can be cleaned from what must be repaired.",
+            "Compare the cost with replacement if the carpet is near the end of its life.",
+            "Leave a full day between cleaning and the next move-in.",
+            "File the invoice with the condition report."
+          ),
+          p("If you have several units, send one list with addresses, rooms and vacancy dates. We can itemize the quote by address."),
+        ],
+      },
+      {
+        heading: "Busy dates to plan around",
+        blocks: [
+          p("The end of April, the end of August and the first of most months are popular moving dates. In student areas of [Hamilton](/service-areas/hamilton/carpet-cleaning), [Waterloo](/service-areas/waterloo/carpet-cleaning), [Guelph](/service-areas/guelph/carpet-cleaning) and [St. Catharines](/service-areas/st-catharines/carpet-cleaning), it pays to book as soon as you know the date."),
+          p("For your rights and duties, go to the Landlord and Tenant Board or a community legal clinic. For the carpet, [request a free quote](/free-estimate?service=carpet-cleaning)."),
+        ],
+      },
+    ],
+    services: ["carpet-cleaning", "stair-cleaning"],
+  },
+  {
+    slug: "carpet-cleaning-methods-compared",
+    title: "Steam, Low-Moisture or Dry: Carpet Cleaning Methods Compared",
+    metaTitle: "Carpet Cleaning Methods Compared: Steam vs. Dry | Ironmark",
+    description:
+      "How hot water extraction, low-moisture, dry compound and shampoo carpet cleaning differ in drying time, soil removal and suitability for your carpet.",
+    category: "Carpet Care",
+    published: "2026-12-19",
+    image: img.carpet,
+    answer:
+      "Hot water extraction, often called steam cleaning, rinses soil out of the pile and suits most synthetic carpet, but it takes longer to dry. Low-moisture and dry compound methods dry faster and suit light soil or moisture-sensitive carpet. The fibre, the backing and how dirty it is should decide the method.",
+    sections: [
+      {
+        heading: "Four common methods side by side",
+        blocks: [
+          {
+            type: "table",
+            head: ["Method", "How it works", "Drying", "Often suits"],
+            rows: [
+              ["Hot water extraction", "Solution is sprayed in and vacuumed out", "Several hours or longer", "Synthetic carpet with embedded soil"],
+              ["Low-moisture (encapsulation)", "Product surrounds soil, dries and is vacuumed up", "Usually faster", "Light to moderate soil"],
+              ["Dry compound", "Damp, absorbent granules are brushed in and vacuumed", "Very short", "Carpet that should not get wet"],
+              ["Shampoo", "Foam is worked in with a brush", "Varies", "Rarely a first choice, as residue can stay behind"],
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Is it really steam?",
+        blocks: [
+          p("Not usually. Steam cleaning is the everyday name for hot water extraction, which uses hot liquid water and strong suction. Very high heat is not better for every carpet. Wool, for example, needs a gentler approach."),
+        ],
+      },
+      {
+        heading: "Questions to ask any carpet cleaner",
+        blocks: [
+          ul(
+            "Which method do you suggest for my carpet, and why?",
+            "How will you check the fibre and the backing?",
+            "How long is it likely to take to dry?",
+            "What is included in the price, and what costs extra?",
+            "What do you think will not come out?"
+          ),
+          p("Clear answers tell you more than a brand name or a low advertised price. Our guide to [carpet cleaning costs](/blog/carpet-cleaning-cost-hamilton) explains what goes into a quote."),
+        ],
+      },
+      {
+        heading: "Which one is right for you?",
+        blocks: [
+          p("Check your carpet's warranty first, as some name an accepted method. Then consider the soil. Dry, light dust needs less than a hallway with years of traffic. If you have wool, an older jute-backed carpet or a below-grade room, moisture control matters most."),
+          p("When you request [carpet cleaning](/services/carpet-cleaning), tell us the fibre if you know it and the age of the carpet. We will recommend an approach and explain the [drying time](/blog/how-long-do-carpets-take-to-dry)."),
+        ],
+      },
+    ],
+    services: ["carpet-cleaning"],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((x) => x.slug === slug);

@@ -205,7 +205,7 @@ export const carpetCleaning: LocalEntries = {
     ],
     ["Move-out date and key handover time", "Number of carpeted bedrooms and halls", "The exact wording of any cleaning clause"],
     [
-      ["Will professional cleaning get my deposit back?", "We cannot promise that, as it is between you and your landlord. A clean carpet, dated photos and an itemized invoice give you a clear record of what was done."],
+      ["Will professional cleaning get my deposit back?", "In Ontario, a rental deposit normally covers the last month of rent and cannot be held for damage. A landlord can still claim for damage beyond normal wear, so dated photos and an itemized invoice are a useful record."],
       ["Can you clean between tenants on the same day?", "It is risky. Carpet needs drying time before furniture goes on it. Try to keep at least a full day between move-out and move-in."],
     ],
   ],
