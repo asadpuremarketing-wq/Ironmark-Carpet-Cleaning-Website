@@ -1,6 +1,5 @@
 import { randomBytes } from "node:crypto";
 import { NextResponse } from "next/server";
-import { addOns } from "@/content/pricing";
 import { services } from "@/content/services";
 import { emailConfigured, sendEmails, sendWebhook, webhookConfigured, type Photo } from "@/lib/email";
 import { LIMITS, parseRequest } from "@/lib/request";
@@ -46,11 +45,7 @@ export async function POST(request: Request) {
   const elapsed = Number(form.get("elapsed"));
   if (!Number.isFinite(elapsed) || elapsed < 1500) return fail(400, "That was very quick. Please press the button once more.");
 
-  const { data, errors } = parseRequest(
-    form,
-    services.map((s) => s.slug),
-    addOns.filter((a) => a.published).map((a) => a.id)
-  );
+  const { data, errors } = parseRequest(form, services.map((s) => s.slug));
 
   const photos: Photo[] = [];
   const files = form.getAll("photos").filter((f): f is File => typeof f !== "string" && f.size > 0);

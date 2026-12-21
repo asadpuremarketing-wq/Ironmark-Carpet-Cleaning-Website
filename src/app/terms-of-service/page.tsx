@@ -15,9 +15,10 @@ export default function TermsPage() {
       title="Terms of Service"
       path="/terms-of-service"
       text="Plain-language terms for using this website and requesting our services."
-      updated="December 19, 2026"
+      updated="December 20, 2026"
       sections={[
         { id: "quotes", title: "Quotes", body: <p>Quotes are free and based on the information and photos you give us. If the scope or condition is different when we arrive, we will explain the difference and agree on any change with you before work begins.</p> },
+        { id: "prices", title: "Prices", body: <p>Published prices are in Canadian dollars, before applicable HST, and apply to standard sizes, suitable fabrics and ordinary soiling. The minimum charge for a visit is $129. Commercial carpets, severe contamination, delicate fabrics and oversized areas are quoted individually. Estimates from the price calculator are confirmed with you before your appointment.</p> },
         { id: "booking", title: "Appointment requests", body: (
           <>
             <p>A booking submitted on this website is a request. It becomes an appointment only when we have confirmed the date, time and quote with you.</p>

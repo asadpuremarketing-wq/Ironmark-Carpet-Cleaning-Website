@@ -2,7 +2,7 @@ import Hero from "./Hero";
 import Icon from "./Icon";
 import RequestForm from "./RequestForm";
 import { Breadcrumbs } from "./ui";
-import { addOns, packages } from "@/content/pricing";
+import { decodeSelection, encodeSelection, estimate } from "@/content/pricing";
 import { getService, serviceLinks } from "@/content/services";
 import { dateWindow } from "@/lib/booking";
 import type { RequestType } from "@/lib/request";
@@ -16,16 +16,18 @@ type Props = {
   text: string;
   nextTitle: string;
   next: string[];
-  query: { service?: string | string[]; package?: string | string[] };
+  query: { service?: string | string[]; items?: string | string[] };
 };
 
 const first = (v?: string | string[]) => (Array.isArray(v) ? v[0] : v) ?? "";
 
-/** Shared shell for the quote and booking pages. Accepts ?service=slug and ?package=id. */
+/** Shared shell for the quote and booking pages. Accepts ?service=slug and ?items=rooms:3,... from the price calculator. */
 export default function RequestPage({ type, path, crumb, title, text, nextTitle, next, query }: Props) {
-  const pkg = packages.find((p) => p.id === first(query.package));
+  const selection = decodeSelection(first(query.items));
+  const items = encodeSelection(selection);
   const service = getService(first(query.service));
-  const initial = pkg?.services ?? (service ? [service.slug] : []);
+  const fromItems = estimate(selection).services;
+  const initial = fromItems.length ? fromItems : service ? [service.slug] : [];
   const { min, max } = dateWindow();
   return (
     <>
@@ -33,14 +35,12 @@ export default function RequestPage({ type, path, crumb, title, text, nextTitle,
       <section className="bg-white py-10 md:py-16">
         <div className="container-max grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[minmax(0,1fr)_21rem] lg:gap-16">
           <RequestForm
-            key={initial.join()}
+            key={items || initial.join()}
             services={serviceLinks}
             type={type}
             source={path.slice(1)}
             initialServices={initial}
-            packageId={pkg?.id}
-            packageName={pkg?.name}
-            addOns={addOns.filter((a) => a.published)}
+            items={items}
             dateMin={min}
             dateMax={max}
           />

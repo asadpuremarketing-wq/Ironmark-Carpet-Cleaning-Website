@@ -3,16 +3,18 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Faq from "@/components/Faq";
 import Hero from "@/components/Hero";
+import InShort from "@/components/InShort";
 import Icon from "@/components/Icon";
 import QuoteCard from "@/components/QuoteCard";
 import { AreaPill } from "@/components/cards";
 import { BeforeAfter } from "@/components/sections";
 import { Breadcrumbs, FinalCta, JsonLd, SectionHeading } from "@/components/ui";
-import { areas, getArea } from "@/content/areas";
+import { areas, getArea, placesIn } from "@/content/areas";
 import { serviceHref } from "@/content/local";
 import { getService, services } from "@/content/services";
 import { areaServiceSchema, faqSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
+import { business } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -45,6 +47,9 @@ export default async function AreaPage({ params }: Props) {
       <section className="section-y bg-white">
         <div className="container-max grid gap-12 lg:grid-cols-[1.4fr_0.6fr] lg:gap-16">
           <div className="flex max-w-[68ch] flex-col gap-11">
+            <InShort>
+              {business.name} cleans carpets, stairs, area rugs, sofas, upholstery and mattresses, and treats pet stains and odours, at homes in {a.name}, Ontario. We cover {placesIn(a, 0, 4)}, and travel from our base in {business.address.locality}.
+            </InShort>
             {a.sections.map((s) => (
               <div key={s.heading}>
                 <h2 className="font-heading text-2xl font-extrabold text-navy-900 md:text-[1.75rem]">{s.heading}</h2>

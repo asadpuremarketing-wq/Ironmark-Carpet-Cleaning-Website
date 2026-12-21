@@ -2,12 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { getArea } from "@/content/areas";
 import type { Post } from "@/content/blog";
-import { formatPrice, type Package } from "@/content/pricing";
 import type { Project } from "@/content/projects";
 import { getService, type Service } from "@/content/services";
 import BeforeAfterSlider from "./BeforeAfterSlider";
 import Icon from "./Icon";
-import { CheckList } from "./ui";
 
 export function ServiceCard({ service, heading: H = "h3" }: { service: Service; heading?: "h2" | "h3" }) {
   return (
@@ -28,27 +26,6 @@ export function ServiceCard({ service, heading: H = "h3" }: { service: Service; 
         </span>
       </div>
     </Link>
-  );
-}
-
-export function PriceCard({ pkg }: { pkg: Package }) {
-  const price = formatPrice(pkg);
-  return (
-    <div className={`flex flex-col rounded-2xl border p-6 ${pkg.featured ? "border-brand-blue/50 bg-brand-blue/6" : "border-navy-900/12 bg-white"}`}>
-      <h3 className="font-heading text-lg font-bold text-navy-900">{pkg.name}</h3>
-      <p className="mt-2 text-[0.9375rem] leading-relaxed text-navy-900/75">{pkg.description}</p>
-      {price && <p className="mt-4 font-heading text-2xl font-extrabold text-brand-blue-dark">{price}</p>}
-      <p className="mb-3 mt-5 text-sm font-semibold text-navy-900">{pkg.featured ? "How it works" : "Quoted by"}</p>
-      <CheckList items={pkg.quotedBy} className="mb-6 text-[0.9375rem]" />
-      <Link
-        href={`/free-estimate?package=${pkg.id}`}
-        prefetch={false}
-        aria-label={`Request a Quote: ${pkg.name}`}
-        className={`btn btn-sm mt-auto self-start ${pkg.featured ? "btn-primary" : "btn-ghost-light"}`}
-      >
-        Request a Quote
-      </Link>
-    </div>
   );
 }
 

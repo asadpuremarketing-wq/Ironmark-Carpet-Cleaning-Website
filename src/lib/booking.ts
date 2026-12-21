@@ -1,5 +1,3 @@
-import { packages } from "@/content/pricing";
-
 /**
  * Booking rules.
  *
@@ -7,7 +5,7 @@ import { packages } from "@/content/pricing";
  * confirmed until the business replies. This is the launch setting.
  *
  * To offer exact start times, fill in `hours`, set `slotsEnabled: true` and give
- * packages a `durationMinutes` in content/pricing.ts. The form then shows real
+ * estimateDuration() a duration per service. The form then shows real
  * openings from computeSlots(), allowing for duration, travel time and anything
  * in `blockedIntervals`. Submissions are still requests until a live calendar
  * feeds `blockedIntervals` (see README, "Online scheduling").
@@ -96,10 +94,8 @@ export function computeSlots(date: string, durationMinutes: number, config: Conf
   return slots;
 }
 
-/** Sum of configured package durations for the chosen services, or the default. */
+/** Job length for appointment slots. Uses the default until durations per service are configured. */
 export function estimateDuration(serviceSlugs: string[]): number {
-  const known = packages
-    .filter((p) => p.services.length === 1 && serviceSlugs.includes(p.services[0]) && p.durationMinutes)
-    .reduce((sum, p) => sum + (p.durationMinutes ?? 0), 0);
-  return known || bookingConfig.defaultDurationMinutes;
+  void serviceSlugs;
+  return bookingConfig.defaultDurationMinutes;
 }

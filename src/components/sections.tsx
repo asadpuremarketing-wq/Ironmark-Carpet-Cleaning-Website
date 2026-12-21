@@ -2,12 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { areasByRegion } from "@/content/areas";
 import { equipmentPhotos } from "@/content/equipment";
-import { activePromotions, formatPrice, packages } from "@/content/pricing";
+import { money, packages, roomsPrice } from "@/content/pricing";
 import { projects } from "@/content/projects";
 import { reviews } from "@/content/reviews";
-import { todayInToronto } from "@/lib/booking";
 import { business } from "@/lib/site";
-import { PriceCard, ProjectCard } from "./cards";
+import { ProjectCard } from "./cards";
+import { MinimumNotice, PackageCard } from "./pricing";
 import Icon from "./Icon";
 import { CheckList, SectionHeading, TextLink } from "./ui";
 
@@ -36,40 +36,23 @@ export function Reviews() {
   );
 }
 
-export function Promotions() {
-  const active = activePromotions(todayInToronto());
-  if (!active.length) return null;
-  return (
-    <div className="mb-10 grid gap-5 md:grid-cols-2">
-      {active.map((p) => (
-        <div key={p.id} className="rounded-2xl bg-navy-900 p-7 text-white">
-          <h3 className="font-heading text-xl font-bold">{p.title}</h3>
-          <p className="mt-2 leading-relaxed text-brand-silver/85">{p.description}</p>
-          <p className="mt-3 text-sm text-brand-silver/75">{p.terms} Ends {new Intl.DateTimeFormat("en-CA", { dateStyle: "long", timeZone: "UTC" }).format(new Date(p.endsOn))}.</p>
-          <Link href={`/book-online${p.packageIds[0] ? `?package=${p.packageIds[0]}` : ""}`} className="btn btn-sm btn-primary mt-5">Book This Offer</Link>
-        </div>
-      ))}
-    </div>
-  );
-}
-
-const anyPrice = packages.some((p) => formatPrice(p));
-
-export function PricingSection({ heading = true }: { heading?: boolean }) {
+export function PricingSection() {
   return (
     <section className="section-y bg-white">
       <div className="container-max">
-        {heading && (
-          <SectionHeading
-            eyebrow="Pricing"
-            title={anyPrice ? "Packages and Current Offers" : "Quoted to Your Home, Not a Template"}
-            text="Pick what you need and get one clear quote. Combine carpets, stairs and furniture to have everything done in a single visit."
-            action={<TextLink href="/pricing">How our pricing works</TextLink>}
-          />
-        )}
-        <Promotions />
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:[&>:last-child]:col-span-2">
-          {packages.map((p) => <PriceCard key={p.id} pkg={p} />)}
+        <SectionHeading
+          eyebrow="Pricing"
+          title="Simple, Fixed Prices"
+          text={`Carpet cleaning from ${money(roomsPrice(1))} for one room and ${money(roomsPrice(2))} for two. Packages bundle the most common jobs.`}
+          action={<TextLink href="/pricing">See the full price list</TextLink>}
+        />
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {packages.map((p, i) => <PackageCard key={p.id} pkg={p} featured={i === 2} />)}
+        </div>
+        <MinimumNotice className="mt-8" />
+        <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <Link href="/pricing#calculator" className="btn btn-primary">Calculate Your Price</Link>
+          <TextLink href="/pricing#commercial">Commercial carpet cleaning quotes</TextLink>
         </div>
       </div>
     </section>

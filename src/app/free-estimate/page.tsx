@@ -8,7 +8,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/free-estimate",
 });
 
-export default async function Page({ searchParams }: { searchParams: Promise<{ service?: string; package?: string }> }) {
+export default async function Page({ searchParams }: { searchParams: Promise<{ service?: string; items?: string }> }) {
   return (
     <RequestPage
       type="quote"

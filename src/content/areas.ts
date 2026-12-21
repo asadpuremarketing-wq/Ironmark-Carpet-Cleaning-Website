@@ -29,6 +29,13 @@ export const regions: { id: Region; name: string }[] = [
   { id: "waterloo", name: "Waterloo Region & Area" },
 ];
 
+/** "A, B and C" from the area's neighbourhoods. `offset` varies the pick, so sister pages name different places. */
+export function placesIn(a: Area, offset = 0, count = 3) {
+  const n = a.neighbourhoods;
+  const picked = Array.from({ length: Math.min(count, n.length) }, (_, i) => n[(offset + i) % n.length]);
+  return `${picked.slice(0, -1).join(", ")} and ${picked.at(-1)}`;
+}
+
 export const areas: Area[] = [
   {
     slug: "hamilton",

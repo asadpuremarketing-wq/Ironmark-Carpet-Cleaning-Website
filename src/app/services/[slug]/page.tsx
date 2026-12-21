@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Faq from "@/components/Faq";
 import Hero from "@/components/Hero";
+import InShort from "@/components/InShort";
 import Icon from "@/components/Icon";
 import QuoteCard from "@/components/QuoteCard";
 import { AreaPill, PostCard, ServiceCard } from "@/components/cards";
@@ -12,10 +13,12 @@ import { Breadcrumbs, CheckList, FinalCta, JsonLd, SectionHeading, TextLink } fr
 import { areas } from "@/content/areas";
 import { posts as allPosts, postsForService } from "@/content/blog";
 import { areaHref } from "@/content/local";
-import { formatPrice, packages } from "@/content/pricing";
+import { priceCategories } from "@/content/pricing";
+import { MinimumNotice, PriceTable } from "@/components/pricing";
 import { getService, services } from "@/content/services";
 import { faqSchema, serviceSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
+import { business } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -34,8 +37,7 @@ export default async function ServicePage({ params }: Props) {
   const related = s.related.map(getService).filter((x) => x !== undefined);
   const own = postsForService(s.slug);
   const posts = [...own, ...allPosts.filter((p) => !own.includes(p))].slice(0, 3);
-  const pkg = packages.find((p) => p.services.length === 1 && p.services[0] === s.slug);
-  const price = pkg ? formatPrice(pkg) : null;
+  const prices = priceCategories.filter((c) => c.services.includes(s.slug));
 
   return (
     <>
@@ -51,6 +53,11 @@ export default async function ServicePage({ params }: Props) {
       <section className="section-y bg-white">
         <div className="container-max grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <div>
+            <div className="mb-10">
+              <InShort>
+                {business.name} {s.does}. We are based in {business.city}, Ontario, and come to homes across the Greater Toronto Area, Niagara and Waterloo Region.
+              </InShort>
+            </div>
             <h2 className="h2 text-navy-900">What the Service Covers</h2>
             {s.about.map((t) => <p key={t} className="mt-5 text-[1.0625rem] leading-relaxed text-navy-900/75">{t}</p>)}
             <CheckList items={s.includes} className="mt-7" />
@@ -95,15 +102,16 @@ export default async function ServicePage({ params }: Props) {
       <BeforeAfter service={s.slug} title={`${s.shortName}: Before and After`} />
 
       <section className="section-y bg-white">
-        <div className="container-max grid gap-10 lg:grid-cols-2 lg:gap-16">
+        <div className="container-max grid items-start gap-10 lg:grid-cols-2 lg:gap-16">
           <div>
-            <h2 className="h2 text-navy-900">What Affects the Price</h2>
-            {price && <p className="mt-4 font-heading text-3xl font-extrabold text-brand-blue-dark">{price}</p>}
-            <p className="mt-4 leading-relaxed text-navy-900/75">{s.pricingIntro}</p>
-            <CheckList items={s.pricingFactors} className="mt-6" />
+            <h2 className="h2 text-navy-900">{s.name} Prices</h2>
+            <div className="mt-6 flex flex-col gap-5">
+              {prices.map((c) => <PriceTable key={c.id} category={c} />)}
+            </div>
+            <MinimumNotice className="mt-5" />
             <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
-              <Link href={`/free-estimate?service=${s.slug}`} prefetch={false} className="btn btn-primary">Request a Quote</Link>
-              <TextLink href="/pricing">How pricing works</TextLink>
+              <Link href="/pricing#calculator" prefetch={false} className="btn btn-primary">Calculate Your Price</Link>
+              <Link href={`/book-online?service=${s.slug}`} prefetch={false} className="btn btn-ghost-light">Book Online</Link>
             </div>
           </div>
           <div className="self-start rounded-2xl bg-navy-900 p-7 sm:p-9">

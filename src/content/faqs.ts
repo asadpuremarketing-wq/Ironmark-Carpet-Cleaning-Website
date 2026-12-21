@@ -3,7 +3,7 @@ import type { Faq } from "./services";
 export const generalFaqs: Faq[] = [
   {
     q: "How much does carpet cleaning cost?",
-    a: "Cost depends on the number and size of rooms, the type and condition of the carpet, stains or pet concerns, and any stairs, rugs or furniture you add. Tell us what you need cleaned and we will send a free quote with the scope written out.",
+    a: "One standard room is $69, two rooms are $129 and three rooms are $179, before HST. Hallways, stairs, furniture, mattresses and rugs have their own fixed prices, and the minimum booking is $129. See the pricing page for the full list and a calculator.",
   },
   {
     q: "How long do carpets take to dry?",

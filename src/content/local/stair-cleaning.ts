@@ -192,7 +192,7 @@ export const stairCleaning: LocalEntries = {
     ],
     ["Your stair sum, flight by flight", "Iron railings or carpeted half-walls", "Which flight leads to the only bathroom"],
     [
-      ["Is a landing priced like a step?", "No, it is counted separately because the size varies. Give us a rough measurement, or include it in the photo."],
+      ["Is a landing priced like a step?", "No. A landing is $20. A staircase is $79 for up to 14 steps, and each step after that is $6."],
       ["Can rust stains around a railing post be removed?", "Sometimes. Rust needs its own treatment and a careful test. If it has been there for years, expect it to lighten rather than disappear."],
     ],
   ],

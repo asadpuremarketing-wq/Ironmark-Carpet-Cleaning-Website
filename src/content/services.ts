@@ -6,6 +6,8 @@ export type Service = {
   /** Short label for chips and tight layouts. */
   shortName: string;
   summary: string;
+  /** Completes "Ironmark Carpet Cleaning ...". Opens the plain-language summary on each page. */
+  does: string;
   metaTitle: string;
   metaDescription: string;
   h1: string;
@@ -15,8 +17,6 @@ export type Service = {
   problems: { title: string; text: string }[];
   benefits: { title: string; text: string }[];
   process: { title: string; text: string }[];
-  pricingIntro: string;
-  pricingFactors: string[];
   /** Plain statement of what the service cannot promise. */
   goodToKnow: string;
   image: { src: string; alt: string };
@@ -26,8 +26,8 @@ export type Service = {
 };
 
 /**
- * Commercial carpet cleaning and carpet protection are planned but not approved.
- * To launch one: add a full entry below (plus a package in pricing.ts if needed).
+ * Commercial carpet cleaning is quote-only (see content/pricing.ts) and has no service page yet.
+ * To launch a service: add a full entry below and its prices in pricing.ts.
  * Navigation, footer, forms, schema, city pages and the sitemap follow this list.
  */
 export const services: Service[] = [
@@ -36,6 +36,7 @@ export const services: Service[] = [
     name: "Carpet Cleaning",
     shortName: "Carpets",
     summary: "Bedrooms, living rooms, hallways and basements, cleaned room by room.",
+    does: "cleans wall-to-wall carpet in bedrooms, living rooms, hallways and basements",
     metaTitle: "Carpet Cleaning: Hamilton, GTA & Niagara | Ironmark",
     metaDescription:
       "Professional carpet cleaning for bedrooms, living rooms, hallways and basements in Hamilton, Burlington, Stoney Creek and nearby. Request a free quote.",
@@ -69,15 +70,6 @@ export const services: Service[] = [
       { title: "Clean", text: "We work through each room in sections, with extra attention to traffic lanes." },
       { title: "Review", text: "We walk the rooms together and go over drying time, airflow and when to move furniture back." },
     ],
-    pricingIntro:
-      "Carpet cleaning is quoted from the rooms you need done. Two bedrooms of similar size can still differ in cost if one has heavy staining.",
-    pricingFactors: [
-      "Number and approximate size of rooms",
-      "Hallways, closets and stairs to include",
-      "Carpet fibre, pile height and condition",
-      "Stains, pet concerns or heavy traffic wear",
-      "How much furniture needs working around",
-    ],
     goodToKnow:
       "Some marks are changes to the fibre itself rather than soil: bleach spots, sun fading, dye transfer, burns and worn pile. Cleaning can improve what surrounds them, but it cannot restore lost colour or fibre.",
     image: { src: "/images/services/carpet-cleaning.jpg", alt: "Carpet extraction wand leaving a cleaner stripe across light grey living room carpet" },
@@ -95,6 +87,7 @@ export const services: Service[] = [
     name: "Upholstery Cleaning",
     shortName: "Upholstery",
     summary: "Dining chairs, armchairs, headboards and other suitable fabric furniture.",
+    does: "cleans dining chairs, armchairs, headboards and other suitable fabric furniture",
     metaTitle: "Upholstery Cleaning: Hamilton, GTA & Niagara | Ironmark",
     metaDescription:
       "Fabric furniture cleaning in Hamilton and nearby: dining chairs, armchairs, benches and headboards, with a fabric check before any cleaning begins.",
@@ -128,15 +121,6 @@ export const services: Service[] = [
       { title: "Clean", text: "We loosen soil and clean panel by panel, controlling how much moisture is used." },
       { title: "Finish", text: "Cushions are set to dry properly and we explain when the piece is ready to use." },
     ],
-    pricingIntro:
-      "Upholstery is quoted by the piece. A photo of each item, and of the care tag if it has one, usually gives us what we need.",
-    pricingFactors: [
-      "Type and number of pieces",
-      "Size, and whether cushions are loose or fixed",
-      "Fabric type and care code",
-      "Condition, staining and pet hair",
-      "Piping, tufting and other detail",
-    ],
     goodToKnow:
       "Care code X means vacuum only, and some silks, velvets, viscose blends and antique fabrics should not be wet-cleaned. We do not clean leather as part of this service. Ask if you are unsure what you have.",
     image: { src: "/images/services/upholstery-cleaning.jpg", alt: "Gloved hands cleaning the seat of a light grey fabric armchair with a handheld upholstery tool" },
@@ -154,6 +138,7 @@ export const services: Service[] = [
     name: "Sofa, Couch & Sectional Cleaning",
     shortName: "Sofas & Sectionals",
     summary: "Sofas, couches, sectionals, loveseats, recliners, chairs and ottomans.",
+    does: "cleans suitable fabric sofas, couches, sectionals, loveseats and recliners",
     metaTitle: "Sofa & Couch Cleaning: Hamilton, GTA & Niagara | Ironmark",
     metaDescription:
       "Couch, sofa and sectional cleaning at your home in Hamilton, Burlington, Stoney Creek and nearby. Send a photo for a free, no-obligation quote.",
@@ -187,15 +172,6 @@ export const services: Service[] = [
       { title: "Clean by section", text: "Crevices are vacuumed, heavy-use areas are pre-treated, then each panel is cleaned." },
       { title: "Dry and reset", text: "Cushions are stood up for airflow and we tell you when to put everything back." },
     ],
-    pricingIntro:
-      "Couches and sectionals are quoted mostly by the number of seats. Count each seating position, including the corner and the chaise.",
-    pricingFactors: [
-      "Number of seats, plus any chaise or corner unit",
-      "Loose cushions versus fixed seats and backs",
-      "Recliner mechanisms and extra panels",
-      "Fabric type and care code",
-      "Stains, pet hair and odours",
-    ],
     goodToKnow:
       "Denim transfer, ink, dye from throws and sun fading can be permanent. Microfibre, polyester and most cotton blends usually clean well, while viscose and some velvets need caution or may not be suitable at all.",
     image: { src: "/images/services/sofa-couch-cleaning.jpg", alt: "Clean beige fabric sectional sofa with navy cushions in a bright living room" },
@@ -213,6 +189,7 @@ export const services: Service[] = [
     name: "Carpeted Stair Cleaning",
     shortName: "Stairs",
     summary: "Treads, risers, edges and landings on carpeted staircases.",
+    does: "cleans the treads, risers, edges and landings of carpeted staircases",
     metaTitle: "Carpeted Stair Cleaning: Hamilton, GTA & Niagara | Ironmark",
     metaDescription:
       "Carpeted stair cleaning for full staircases, steps and landings in Hamilton and surrounding areas. Tell us your step count and get a free quote.",
@@ -246,15 +223,6 @@ export const services: Service[] = [
       { title: "Clean each step", text: "Working through the flight, we treat and clean each tread, nose and riser by hand." },
       { title: "Safe drying", text: "We set up airflow where we can and remind everyone that damp stairs can be slippery." },
     ],
-    pricingIntro:
-      "Stairs are quoted by the step, with landings counted separately. Stand at the bottom and count the treads, and you are most of the way to a quote.",
-    pricingFactors: [
-      "Total number of carpeted steps",
-      "Number and size of landings",
-      "Winders, curves or open sides",
-      "Runner versus wall-to-wall carpet",
-      "Traffic wear, stains and pet hair",
-    ],
     goodToKnow:
       "Damp carpet on stairs can be slippery, and damp socks on a hardwood landing even more so. Plan to limit trips up and down until the steps are dry, particularly with young children or older family members at home.",
     image: { src: "/images/services/stair-cleaning.jpg", alt: "Carpeted residential staircase with dark wood handrail in a bright front hall" },
@@ -272,6 +240,7 @@ export const services: Service[] = [
     name: "Area Rug Cleaning",
     shortName: "Area Rugs",
     summary: "Suitable residential rugs, checked for fibre, dye and backing first.",
+    does: "cleans suitable residential area rugs after checking the fibre, dyes and backing",
     metaTitle: "Area Rug Cleaning: Hamilton, GTA & Niagara | Ironmark",
     metaDescription:
       "Area rug cleaning for suitable residential rugs in Hamilton and surrounding areas. Fibre and dye are checked first. Send dimensions for a free quote.",
@@ -305,15 +274,6 @@ export const services: Service[] = [
       { title: "Clean", text: "Dry soil is removed first, then the rug is cleaned using a method suited to its construction." },
       { title: "Dry", text: "We advise on keeping the rug raised or ventilated, so moisture is not trapped against your floor." },
     ],
-    pricingIntro:
-      "Rugs are quoted by size and fibre. Measure the length and width, and take a photo of the back corner as well as the front.",
-    pricingFactors: [
-      "Length and width",
-      "Fibre: synthetic, wool, cotton, viscose or natural",
-      "Machine-made, hand-tufted or hand-knotted",
-      "Condition, stains and pet accidents",
-      "Fringe and border detail",
-    ],
     goodToKnow:
       "Viscose, silk, jute, sisal, antique and hand-knotted rugs, and rugs with unstable dyes, can be damaged by on-site wet cleaning. We may decline these or suggest a specialist. That is better than risking a rug you care about.",
     image: { src: "/images/services/area-rug-cleaning.jpg", alt: "Navy and cream patterned area rug with fringe on a hardwood living room floor" },
@@ -331,6 +291,7 @@ export const services: Service[] = [
     name: "Mattress Cleaning",
     shortName: "Mattresses",
     summary: "Residential mattresses from crib to king, with careful moisture control.",
+    does: "cleans residential mattresses from crib to king size with careful moisture control",
     metaTitle: "Mattress Cleaning: Hamilton, GTA & Niagara | Ironmark",
     metaDescription:
       "In-home mattress cleaning for crib, twin, double, queen and king sizes in Hamilton and surrounding areas. Careful moisture control and free quotes.",
@@ -364,15 +325,6 @@ export const services: Service[] = [
       { title: "Treat and clean", text: "Spots are treated, then the surface is cleaned with limited moisture." },
       { title: "Air out", text: "We recommend airflow and a realistic drying window before sheets go back on." },
     ],
-    pricingIntro:
-      "Mattress quotes are based on size and how many you would like done. Let us know if you want one side or both.",
-    pricingFactors: [
-      "Mattress size: crib, twin, double, queen or king",
-      "Number of mattresses",
-      "One side or two, where the design allows",
-      "Stains, accidents or odours",
-      "Adding a fabric headboard or box spring",
-    ],
     goodToKnow:
       "This is a cleaning service, not a medical or pest treatment. We do not treat bed bugs, and we make no health or allergy claims. Liquid that has soaked deep into foam may not be fully reachable from the surface.",
     image: { src: "/images/services/mattress-cleaning.jpg", alt: "Gloved hands cleaning a bare white quilted mattress with a handheld extraction tool" },
@@ -390,6 +342,7 @@ export const services: Service[] = [
     name: "Pet Stain & Odour Removal",
     shortName: "Pet Stains & Odours",
     summary: "Targeted treatment for pet accidents on suitable carpet and upholstery.",
+    does: "treats pet stains and odours in suitable carpet and upholstery",
     metaTitle: "Pet Stain & Odour Removal: Hamilton, GTA & Niagara | Ironmark",
     metaDescription:
       "Pet stain and odour treatment for suitable carpets and upholstery in Hamilton and surrounding areas, with an honest assessment first. Get a free quote.",
@@ -422,15 +375,6 @@ export const services: Service[] = [
       { title: "Assess", text: "We examine the areas and explain how deep the problem appears to go." },
       { title: "Treat and clean", text: "Affected spots are treated and given time to work, then the wider area is cleaned." },
       { title: "Follow up", text: "Odour can only be judged once everything is dry. We explain what to watch for and what comes next." },
-    ],
-    pricingIntro:
-      "Pet treatment is quoted alongside the cleaning itself. The more you can tell us about the number and age of the spots, the closer the first quote will be.",
-    pricingFactors: [
-      "Number and size of affected areas",
-      "How recent or repeated the accidents are",
-      "Surface: carpet, stairs, rug or upholstery",
-      "Whether the pad or subfloor may be involved",
-      "Products already used on the area",
     ],
     goodToKnow:
       "No honest cleaner can guarantee complete stain or odour removal. Results depend on age, depth, fibre and previous treatments. We explain the likely outcome before you commit.",

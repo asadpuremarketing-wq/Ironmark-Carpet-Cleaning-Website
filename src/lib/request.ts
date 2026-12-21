@@ -1,3 +1,4 @@
+import { decodeSelection, estimate, type Estimate } from "@/content/pricing";
 import { checkDate } from "./booking";
 
 /**
@@ -46,8 +47,8 @@ export type CleanRequest = {
   rugs: string;
   petConcern: string;
   petDetails: string;
-  addOns: string[];
-  packageId: string;
+  /** Price calculator selection, recalculated here from the published prices. Null without one. */
+  estimate: Estimate | null;
   preferredDate: string;
   preferredTime: string;
   details: string;
@@ -80,11 +81,7 @@ function count(form: FormData, key: string, label: string, max: number, errors: 
   return String(Number(raw));
 }
 
-export function parseRequest(
-  form: FormData,
-  validServices: string[],
-  validAddOns: string[] = []
-): { data: CleanRequest; errors: FieldErrors } {
+export function parseRequest(form: FormData, validServices: string[]): { data: CleanRequest; errors: FieldErrors } {
   const errors: FieldErrors = {};
   const type: RequestType = form.get("type") === "booking" ? "booking" : "quote";
   const full = form.get("variant") === "full";
@@ -104,8 +101,9 @@ export function parseRequest(
   const postalCode = compact.length === 6 ? `${compact.slice(0, 3)} ${compact.slice(3)}` : postalRaw;
   if (!POSTAL.test(postalCode)) errors.postalCode = "Enter a Canadian postal code, such as L8P 1A1.";
 
-  const services = [...new Set(form.getAll("services").map((s) => oneLine(s, 60)))].filter((s) => validServices.includes(s));
-  if (services.length === 0) errors.services = full ? "Choose at least one service." : "Choose a service.";
+  const est = estimate(decodeSelection(oneLine(form.get("items"), 2000)));
+  const services = [...new Set([...form.getAll("services").map((s) => oneLine(s, 60)), ...est.services])].filter((s) => validServices.includes(s));
+  if (services.length === 0 && !est.lines.length) errors.services = full ? "Choose at least one service." : "Choose a service.";
 
   const address = oneLine(form.get("address"), 160);
   if (type === "booking" && address.length < 5) errors.address = "Enter the street address and city where the cleaning will take place.";
@@ -160,8 +158,7 @@ export function parseRequest(
       rugs: has("area-rug-cleaning") ? multiLine(form.get("rugs"), 400) : "",
       petConcern: full ? oneLine(form.get("petConcern"), 40) : "",
       petDetails: full ? multiLine(form.get("petDetails"), 600) : "",
-      addOns: form.getAll("addOns").map((a) => oneLine(a, 60)).filter((a) => validAddOns.includes(a)),
-      packageId: oneLine(form.get("packageId"), 40),
+      estimate: est.lines.length ? est : null,
       preferredDate,
       preferredTime: oneLine(form.get("preferredTime"), 40),
       details: multiLine(form.get("details"), LIMITS.details),

@@ -3,15 +3,20 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import Faq from "@/components/Faq";
 import Hero from "@/components/Hero";
+import InShort from "@/components/InShort";
 import QuoteCard from "@/components/QuoteCard";
 import { AreaPill } from "@/components/cards";
 import { BeforeAfter } from "@/components/sections";
 import { Breadcrumbs, CheckList, FinalCta, JsonLd, TextLink } from "@/components/ui";
-import { getArea } from "@/content/areas";
+import { getArea, placesIn } from "@/content/areas";
 import { postsForService } from "@/content/blog";
+import { priceCategories } from "@/content/pricing";
+import { MinimumNotice, PriceTable } from "@/components/pricing";
 import { getLocalPage, localPages } from "@/content/local";
+import { services } from "@/content/services";
 import { faqSchema, localServiceSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
+import { business } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string; service: string }> };
 
@@ -36,6 +41,7 @@ export default async function LocalServicePage({ params }: Props) {
   const otherServices = localPages.filter((x) => x.area === area && x.service !== service);
   const nearby = area.nearby.flatMap((n) => getLocalPage(n, service.slug) ?? []);
   const post = postsForService(service.slug)[0];
+  const price = priceCategories.find((c) => c.services[0] === service.slug) ?? priceCategories.find((c) => c.services.includes(service.slug));
 
   return (
     <>
@@ -59,13 +65,24 @@ export default async function LocalServicePage({ params }: Props) {
       <section className="section-y bg-white">
         <div className="container-max grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[1.4fr_0.8fr] lg:gap-16">
           <div className="flex max-w-[68ch] flex-col gap-11">
+            <InShort>
+              {business.name} {service.does} in {area.name}, Ontario, including {placesIn(area, services.indexOf(service))}. We are a mobile company based in {business.city} and work at your home.
+            </InShort>
             {p.sections.map((s) => (
               <div key={s.heading}>
                 <h2 className="font-heading text-2xl font-extrabold text-navy-900 md:text-[1.75rem]">{s.heading}</h2>
                 {s.paragraphs.map((t) => <p key={t} className="mt-4 text-[1.0625rem] leading-relaxed text-navy-900/75">{t}</p>)}
               </div>
             ))}
+            {price && (
+              <div>
+                <h2 className="font-heading text-2xl font-extrabold text-navy-900 md:text-[1.75rem]">{service.name} Prices</h2>
+                <div className="mt-5"><PriceTable category={price} limit={6} /></div>
+                <MinimumNotice className="mt-4" />
+              </div>
+            )}
             <div className="flex flex-wrap gap-x-8 gap-y-2">
+              <TextLink href="/pricing#calculator">Calculate your price</TextLink>
               <TextLink href={`/services/${service.slug}`}>How our {service.name.toLowerCase()} works</TextLink>
               {post && <TextLink href={`/blog/${post.slug}`}>{post.title}</TextLink>}
             </div>
@@ -86,7 +103,7 @@ export default async function LocalServicePage({ params }: Props) {
 
       <section className="section-y bg-off-white">
         <div className="container-max grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
-          <h2 className="h2 text-navy-900">Good Questions, Straight Answers</h2>
+          <h2 className="h2 text-navy-900">{service.name} Questions in {area.name}</h2>
           <Faq items={p.faqs} />
         </div>
       </section>

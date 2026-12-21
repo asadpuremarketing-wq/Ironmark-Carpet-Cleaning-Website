@@ -30,7 +30,7 @@ Everything editable is in `src/content`. Pages, navigation, schema, sitemap and 
 | To change | Edit |
 | --- | --- |
 | Phone, address, social links, Google profile, hero trust points | `src/lib/site.ts` |
-| Prices, packages, add-ons, seasonal offers | `src/content/pricing.ts` (`price: null` shows "Request a Quote") |
+| Prices, packages, minimum booking, pricing conditions | `src/content/pricing.ts`. The pricing page, service pages, price calculator, booking form, emails, schema and llms.txt all read from it. |
 | Services | `src/content/services.ts` |
 | City pages | `src/content/areas.ts` (write genuinely local copy for each) |
 | Service pages for each city (133) | `src/content/local/<service>.ts` (write each one for the place; never copy a page and swap the city name) |
@@ -48,7 +48,7 @@ Submissions are **appointment requests**. Rules are in `src/lib/booking.ts`: lea
 
 ### Online scheduling
 
-Once hours and job lengths are known, set `hours` and `slotsEnabled: true`, and give each package a `durationMinutes`. The form then offers start times that fit the job plus travel buffers. Existing jobs are listed in `blockedIntervals`. To confirm bookings automatically, replace that list with a live calendar or database lookup in `/api/availability`, and re-check the slot in `/api/requests`.
+Once hours and job lengths are known, set `hours` and `slotsEnabled: true`, and return a duration per job from `estimateDuration()` in `src/lib/booking.ts`. The form then offers start times that fit the job plus travel buffers. Existing jobs are listed in `blockedIntervals`. To confirm bookings automatically, replace that list with a live calendar or database lookup in `/api/availability`, and re-check the slot in `/api/requests`.
 
 ## Tracking events
 

@@ -114,7 +114,7 @@ export const mattressCleaning: LocalEntries = {
     ],
     ["Full count, by size and floor", "Trundle, roll-up and floor mattresses", "Beds that must be ready first"],
     [
-      ["Is there a better price for several mattresses?", "We quote the whole list as one job, and a single setup is more efficient than separate visits. Send the count and we will show it itemized."],
+      ["How are several mattresses priced?", "Each mattress has a fixed price by size, for one side or both. A queen is $109 for one side or $169 for both. Two or more mattresses in one visit easily reach the $129 minimum booking."],
       ["Should pillows be cleaned too?", "Most pillows can be machine washed, or should be replaced after a few years. We do not clean them as part of this service."],
     ],
   ],

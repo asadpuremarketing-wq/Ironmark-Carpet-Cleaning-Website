@@ -7,6 +7,7 @@ import { trackEvent } from "@/lib/analytics";
 import { getAttribution } from "@/lib/attribution";
 import { bookingConfig, checkDate, timeOfDayOptions } from "@/lib/booking";
 import { furnitureTypes, LIMITS, mattressSizes, parseRequest, type FieldErrors, type RequestType } from "@/lib/request";
+import { decodeSelection, estimate, MINIMUM_VISIT, money } from "@/content/pricing";
 import { business } from "@/lib/site";
 import Icon from "./Icon";
 
@@ -17,9 +18,8 @@ type Props = {
   variant?: "compact" | "full";
   source: string;
   initialServices?: string[];
-  packageId?: string;
-  packageName?: string;
-  addOns?: { id: string; name: string; description: string }[];
+  /** Price calculator selection, e.g. "rooms:3,hallway:1". */
+  items?: string;
   dateMin?: string;
   dateMax?: string;
 };
@@ -52,9 +52,7 @@ export default function RequestForm({
   variant = "full",
   source,
   initialServices = [],
-  packageId = "",
-  packageName,
-  addOns = [],
+  items = "",
   dateMin,
   dateMax,
 }: Props) {
@@ -76,6 +74,8 @@ export default function RequestForm({
   const [slots, setSlots] = useState<string[] | null>(null);
 
   const full = variant === "full";
+  const calculated = estimate(decodeSelection(items));
+  const est = calculated.lines.length ? calculated : null;
   const booking = type === "booking";
   const has = (slug: string) => selected.includes(slug);
   const furniture = has("upholstery-cleaning") || has("sofa-couch-cleaning");
@@ -161,11 +161,7 @@ export default function RequestForm({
     e.preventDefault();
     if (status === "sending" || photoBusy) return;
     const data = new FormData(e.currentTarget);
-    const { errors: found } = parseRequest(
-      data,
-      services.map((s) => s.slug),
-      addOns.map((a) => a.id)
-    );
+    const { errors: found } = parseRequest(data, services.map((s) => s.slug));
     if (Object.keys(found).length) return showErrors(found);
 
     photos.forEach((p) => data.append("photos", p));
@@ -284,7 +280,7 @@ export default function RequestForm({
       <input type="hidden" name="type" value={type} />
       <input type="hidden" name="variant" value={variant} />
       <input type="hidden" name="source" value={source} />
-      <input type="hidden" name="packageId" value={packageId} />
+      {est && <input type="hidden" name="items" value={items} />}
       <div className="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
         <input type="text" name="hp_ref" tabIndex={-1} autoComplete="off" defaultValue="" />
       </div>
@@ -324,11 +320,32 @@ export default function RequestForm({
       {full && (
         <>
           <Group title="What needs cleaning?">
-            {packageName && (
-              <p className="rounded-lg bg-brand-blue/10 px-4 py-3 text-sm text-navy-900">
-                Starting from the <strong>{packageName}</strong>. Add or remove anything below.
+            {est && (
+              <div className="rounded-xl border border-brand-blue/30 bg-brand-blue/6 p-5">
+                <h3 className="font-heading text-lg font-bold text-navy-900">Your estimate</h3>
+                <ul className="mt-3 flex flex-col gap-2 border-b border-navy-900/10 pb-3 text-[0.9375rem]">
+                  {est.lines.map((l) => (
+                    <li key={l.id} className="flex justify-between gap-4">
+                      <span className="text-navy-900/80">{l.id === "rooms" ? l.name : `${l.qty} × ${l.name}`}</span>
+                      <span className="font-semibold text-navy-900">{money(l.amount)}</span>
+                    </li>
+                  ))}
+                </ul>
+                {est.belowMinimum && <p className="mt-3 text-sm text-navy-900/75">Your selection comes to {money(est.subtotal)}. The minimum booking is {money(MINIMUM_VISIT)}.</p>}
+                <p className="mt-3 flex items-end justify-between gap-4">
+                  <span className="text-sm text-navy-900/75">Estimated total, before HST</span>
+                  <span className="font-heading text-2xl font-extrabold text-brand-blue-dark">{money(est.total)}</span>
+                </p>
+                <Link href={`/pricing?items=${items}#calculator`} className="mt-3 inline-block text-sm font-semibold text-brand-blue-dark underline underline-offset-4">Change selection</Link>
+                {selected.map((s) => <input key={s} type="hidden" name="services" value={s} />)}
+              </div>
+            )}
+            {!est && (
+              <p className="text-sm text-navy-900/70">
+                Know what you need? Use our <Link href="/pricing#calculator" className="font-semibold text-brand-blue-dark underline underline-offset-4">price calculator</Link> to see your total first.
               </p>
             )}
+            {!est && (<>
             <fieldset aria-describedby={errors.services ? id("services-error") : undefined}>
               <legend className="mb-3 text-sm font-semibold text-navy-900">Choose every service you want quoted</legend>
               <div className="grid gap-2.5 sm:grid-cols-2">
@@ -413,6 +430,8 @@ export default function RequestForm({
               </Detail>
             )}
 
+            </>)}
+
             {selected.length > 0 && (
               <fieldset>
                 <legend className="mb-3 text-sm font-semibold text-navy-900">Any pet stains or odours?</legend>
@@ -433,17 +452,6 @@ export default function RequestForm({
               </fieldset>
             )}
 
-            {addOns.length > 0 && (
-              <fieldset>
-                <legend className="mb-3 text-sm font-semibold text-navy-900">Add-ons <span className="font-normal text-navy-900/65">(optional)</span></legend>
-                {addOns.map((a) => (
-                  <label key={a.id} className="mb-2 flex gap-3 rounded-lg border border-navy-900/20 bg-white px-4 py-3">
-                    <input type="checkbox" name="addOns" value={a.id} className="mt-0.5 h-5 w-5 accent-brand-blue-dark" />
-                    <span><strong>{a.name}</strong><br /><span className="text-sm text-navy-900/70">{a.description}</span></span>
-                  </label>
-                ))}
-              </fieldset>
-            )}
           </Group>
 
           <Group title={booking ? "Where and when?" : "Where is it, and when suits you?"}>

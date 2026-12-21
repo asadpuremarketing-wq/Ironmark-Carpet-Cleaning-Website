@@ -27,7 +27,8 @@ export type AnalyticsEvent =
   | "form_submit_error"
   | "quote_request"
   | "booking_request"
-  | "service_select";
+  | "service_select"
+  | "calculator_book";
 
 type Params = Record<string, string | number | boolean | undefined>;
 

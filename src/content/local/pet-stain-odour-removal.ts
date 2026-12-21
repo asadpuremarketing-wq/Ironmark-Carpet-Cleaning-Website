@@ -114,7 +114,7 @@ export const petStainOdour: LocalEntries = {
     ],
     ["Sketch or photo with numbered spots", "Hours the dog spends alone downstairs", "Guests or family moving into the space"],
     [
-      ["How do you price several pet spots?", "It depends on the number, the size and the depth, plus the surrounding area to be cleaned. The map helps us give you a useful quote sooner."],
+      ["How do you price several pet spots?", "Pet enzyme stain treatment is $39 per affected area, on top of cleaning the room or item. The map helps us count the areas, so your estimate is right from the start."],
       ["Can basement carpet with pet urine be saved?", "Sometimes. Light or recent spots may respond. If accidents have been regular for years, replacing carpet and pad is often the better use of money."],
     ],
   ],

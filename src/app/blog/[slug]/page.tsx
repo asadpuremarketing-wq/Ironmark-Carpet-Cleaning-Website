@@ -10,6 +10,7 @@ import { getPost, posts, type Block } from "@/content/blog";
 import { getService } from "@/content/services";
 import { articleSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
+import { business } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -84,7 +85,7 @@ export default async function PostPage({ params }: Props) {
         <div className="container-max grid grid-cols-[minmax(0,1fr)] gap-12 py-12 md:py-16 lg:grid-cols-[minmax(0,1fr)_19rem] lg:gap-16">
           <div className="max-w-[70ch] text-[1.0625rem] leading-[1.75] text-navy-900/80">
             <p className="mb-6 text-sm text-navy-900/65">
-              {p.category}. Published <time dateTime={p.published}>{longDate(p.published)}</time>
+              {p.category}. Written by <Link href="/about" className="font-semibold text-brand-blue-dark underline underline-offset-4">{business.name}</Link>. Published <time dateTime={p.published}>{longDate(p.published)}</time>
               {p.updated && <>, updated <time dateTime={p.updated}>{longDate(p.updated)}</time></>}
             </p>
             <div className="relative mb-8 aspect-16/9 overflow-hidden rounded-2xl">

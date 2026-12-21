@@ -3,6 +3,7 @@ import { areas, type Area } from "@/content/areas";
 import { services, type Service } from "@/content/services";
 import type { Post } from "@/content/blog";
 import type { LocalPage } from "@/content/local";
+import { MINIMUM_VISIT, packages, priceCategories } from "@/content/pricing";
 
 const BUSINESS_ID = `${business.siteUrl}/#business`;
 
@@ -89,6 +90,7 @@ export const serviceSchema = (s: Service) => ({
   image: absoluteUrl(s.image.src),
   provider: { "@id": BUSINESS_ID },
   areaServed: areas.map(place),
+  ...priceRange(s.slug),
 });
 
 export const areaServiceSchema = (a: Area) => ({
@@ -112,6 +114,51 @@ export const localServiceSchema = (p: LocalPage) => ({
   image: absoluteUrl(p.service.image.src),
   provider: { "@id": BUSINESS_ID },
   areaServed: place(p.area),
+});
+
+/** Lowest and highest published price for a service, for its Service markup. */
+function priceRange(slug: string) {
+  const prices = priceCategories.filter((c) => c.services.includes(slug)).flatMap((c) => c.rows.flatMap((r) => r.prices));
+  if (!prices.length) return {};
+  return {
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "CAD",
+      lowPrice: Math.min(...prices),
+      highPrice: Math.max(...prices),
+      url: absoluteUrl("/pricing"),
+    },
+  };
+}
+
+const offer = (name: string, price: number, description?: string) => ({
+  "@type": "Offer",
+  name,
+  ...(description ? { description } : {}),
+  price,
+  priceCurrency: "CAD",
+  priceSpecification: { "@type": "UnitPriceSpecification", price, priceCurrency: "CAD", valueAddedTaxIncluded: false },
+  itemOffered: { "@type": "Service", name },
+});
+
+/** The full published price list, for the pricing page. */
+export const priceCatalogSchema = () => ({
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  name: "Ironmark Carpet Cleaning price list",
+  description: `Prices in CAD, before HST. Minimum booking $${MINIMUM_VISIT}.`,
+  url: absoluteUrl("/pricing"),
+  provider: { "@id": BUSINESS_ID },
+  itemListElement: [
+    ...priceCategories.map((c) => ({
+      "@type": "OfferCatalog",
+      name: c.title,
+      itemListElement: c.rows.flatMap((r) =>
+        r.prices.map((p, i) => offer(c.columns ? `${c.title}: ${r.label}, ${c.columns[i].toLowerCase()}` : `${c.title}: ${r.label}`, p, r.unit))
+      ),
+    })),
+    { "@type": "OfferCatalog", name: "Cleaning packages", itemListElement: packages.map((p) => offer(`${p.name} package`, p.price, p.includes)) },
+  ],
 });
 
 export const faqSchema = (faqs: { q: string; a: string }[]) => ({

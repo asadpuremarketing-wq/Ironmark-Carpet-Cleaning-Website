@@ -3,6 +3,7 @@ import { posts } from "@/content/blog";
 import { generalFaqs } from "@/content/faqs";
 import { localPages } from "@/content/local";
 import { services } from "@/content/services";
+import { MINIMUM_VISIT, money, packages, priceCategories, pricingConditions } from "@/content/pricing";
 import { absoluteUrl, business } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -22,6 +23,20 @@ export function GET() {
 
 ## Services
 ${services.map((s) => `- [${s.name}](${absoluteUrl(`/services/${s.slug}`)}): ${s.summary}`).join("\n")}
+
+## Prices (CAD, before HST)
+Full list and calculator: ${absoluteUrl("/pricing")}. Minimum booking: ${money(MINIMUM_VISIT)}.
+
+${priceCategories.map((c) => `### ${c.title}\n${c.rows.map((r) => `- ${r.label}: ${c.columns ? r.prices.map((p, i) => `${c.columns![i].toLowerCase()} ${money(p)}`).join(", ") : money(r.prices[0])}${r.unit ? ` ${r.unit}` : ""}`).join("\n")}${c.notes.length ? `\n${c.notes.join(" ")}` : ""}`).join("\n\n")}
+
+### Cleaning packages
+${packages.map((p) => `- ${p.name}: ${money(p.price)} (${p.includes})`).join("\n")}
+
+### Commercial carpet cleaning
+Custom quote.
+
+### Conditions
+${pricingConditions.map((c) => `- ${c}`).join("\n")}
 
 ## Service areas
 ${areasByRegion.map((r) => `- ${r.name}: ${r.areas.map((a) => a.name).join(", ")}`).join("\n")}

@@ -98,7 +98,7 @@ export const posts: Post[] = [
         heading: "How to get an accurate quote quickly",
         blocks: [
           p("Send the number of carpeted rooms, the number of carpeted steps, your postal code, and a few photos of the worst areas. Mention pets and any product you have already used on a stain. That is usually enough to price the work without a visit."),
-          p("You can do all of that on our [free estimate form](/free-estimate), and our [pricing page](/pricing) shows what each type of quote is based on."),
+          p("You can do all of that on our [free estimate form](/free-estimate), and our [pricing page](/pricing) lists our fixed prices, with a calculator for your total."),
         ],
       },
     ],
