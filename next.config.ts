@@ -28,6 +28,8 @@ const nextConfig: NextConfig = {
       { source: "/get-a-quote", destination: "/free-estimate", permanent: false },
       { source: "/book", destination: "/book-online", permanent: false },
       { source: "/areas", destination: "/service-areas", permanent: true },
+      // Areas no longer served. Indexed links land on the service area list instead of a 404.
+      { source: "/service-areas/:area(brampton|toronto|milton)/:service*", destination: "/service-areas", permanent: true },
     ];
   },
 };

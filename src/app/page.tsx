@@ -53,7 +53,7 @@ export default function Home() {
         <div className="container-max">
           <SectionHeading
             eyebrow="Where we work"
-            title="Serving Hamilton, the GTA, Niagara and Waterloo Region"
+            title="Serving Hamilton, Halton, Niagara and Waterloo Region"
             text="We are a mobile business based in Hamilton. Choose your community for local details, or enter your postal code in the quote form."
             action={<TextLink href="/service-areas">View all service areas</TextLink>}
           />

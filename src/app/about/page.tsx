@@ -18,7 +18,7 @@ const facts = [
   ["Business", "Ironmark Carpet Cleaning"],
   ["What we do", "Mobile carpet, upholstery, sofa, stair, area rug and mattress cleaning, and pet stain and odour treatment"],
   ["Address", business.address.full],
-  ["We serve", "Hamilton, the Greater Toronto Area, Niagara, Waterloo Region, Guelph and Brantford"],
+  ["We serve", "Hamilton, Burlington, Oakville, Mississauga, Niagara, Haldimand, Waterloo Region, Guelph and Brantford"],
   ["Who we help", "Homeowners, tenants, landlords and property managers"],
 ];
 

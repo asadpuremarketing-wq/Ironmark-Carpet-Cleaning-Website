@@ -31,6 +31,6 @@ export const generalFaqs: Faq[] = [
   },
   {
     q: "Which areas do you serve?",
-    a: "We are based in Hamilton and travel to Stoney Creek, Ancaster, Dundas, Grimsby, Burlington, Oakville, Milton, Mississauga, Brampton, Toronto, St. Catharines, Niagara Falls, Niagara-on-the-Lake, Kitchener, Waterloo, Cambridge, Guelph, Brantford and nearby communities.",
+    a: "We are based in Hamilton and travel to Stoney Creek, Ancaster, Dundas, Grimsby, Binbrook, Caledonia, Burlington, Oakville, Mississauga, St. Catharines, Niagara Falls, Niagara-on-the-Lake, Lincoln, Welland, Fort Erie, Kitchener, Waterloo, Cambridge, Guelph, Brantford and nearby communities.",
   },
 ];

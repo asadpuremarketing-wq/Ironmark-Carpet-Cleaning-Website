@@ -62,8 +62,34 @@ export const carpetCleaning: LocalEntries = {
     ],
     ["Number of bedrooms and any carpeted closets", "Floor level and elevator rules", "Whether the bed can be moved or should stay"],
     [
-      ["Is there a minimum size for a carpet job in Grimsby?", "Send the list and we will tell you. If a single room is hard to schedule on its own, we may suggest adding a mattress, chair or sofa to make the trip worthwhile."],
+      ["Is there a minimum for a carpet job in Grimsby?", "Every visit has a $129 minimum. Two standard rooms come to exactly $129, and a single bedroom can be combined with a mattress, a chair or the stairs to reach it."],
       ["Do you clean around the bed or underneath it?", "Either. Moving a bed takes agreement in advance, as some frames do not like being shifted. Tell us the size and type when you request your quote."],
+    ],
+  ],
+  binbrook: [
+    "Carpet cleaning in Binbrook for newer homes: builder carpet, upper halls and bedrooms cleaned before traffic lanes set in. Rooms from $69, $129 minimum.",
+    "Builder carpet in a newer Binbrook home looks fine for the first year or two. Then a grey path appears from the top of the stairs to the main bedroom, and it rarely fades on its own.",
+    [
+      ["Why the upper hall goes first", "Every trip upstairs funnels through a short hall, so it takes the traffic of the whole house. Grit settles at the base of the pile, the fibres bend over and the light catches them differently. That is what makes a lane look grey even when it is not especially dirty.", "Cleaning lifts the soil and lets many fibres stand up again. Where the pile has been crushed for years, some of the change is wear, which cleaning can improve but not undo."],
+      ["Room counts for a typical house", "A common Binbrook layout has three or four carpeted bedrooms, an upper hall and the stairs. That fits the Carpet and Stairs package (3 rooms, hallway and staircase) at $269, or individual rooms from $69. A bedroom up to 150 sq. ft. is a standard room, and a large primary bedroom may be an oversized room."],
+    ],
+    ["Number of bedrooms and their rough sizes", "Whether the upper hall and stairs are carpeted", "How old the carpet is"],
+    [
+      ["How soon should new carpet be cleaned?", "Many carpet warranties expect regular professional cleaning, so check yours. For most households, a first clean around the second year catches the traffic lanes before they set."],
+      ["Is a large primary bedroom priced as one room?", "Rooms up to 150 sq. ft. are standard rooms. Between 151 and 300 sq. ft. it is an oversized room at $99. Measure it or send the floor plan and we will tell you which applies."],
+    ],
+  ],
+  caledonia: [
+    "Carpet cleaning in Caledonia for older homes near the Grand River and newer houses on the edge of town. Rooms from $69, cleaned at your home.",
+    "Near the Grand River, summer air can stay heavy for days. Carpet in Caledonia homes feels it: it holds odours longer and takes longer to dry.",
+    [
+      ["Humidity and drying time", "Moist air slows evaporation. After cleaning, carpet dries fastest with the air conditioning or a dehumidifier running and the windows closed on a muggy day. On a dry, breezy day, open up instead.", "We keep moisture low, extract thoroughly and talk you through airflow before we leave. Thick carpet and basements take longer, so keep foot traffic light until the carpet feels dry."],
+      ["Basements in newer homes", "Finished basements in newer Caledonia homes are often large, open spaces. Rooms up to 150 sq. ft. are standard rooms, and rooms up to 300 sq. ft. are oversized rooms at $99. A basement or open area over 300 sq. ft. needs a quote, so send its rough size."],
+    ],
+    ["Rough size of any basement area", "Whether the home has air conditioning or a dehumidifier", "Rooms and halls to include"],
+    [
+      ["Why does my carpet smell musty after rain?", "Damp air can bring out odours already in the carpet or the pad. Cleaning helps with the carpet itself. If the smell comes from water below the floor, that needs to be fixed first."],
+      ["Do you clean carpet in York and Cayuga?", "Yes, along with other nearby Haldimand County communities. Mention yours when you book."],
     ],
   ],
   burlington: [
@@ -105,45 +131,6 @@ export const carpetCleaning: LocalEntries = {
       ["Do you work in the evening so shift workers can sleep?", "Tell us the quiet hours in your household when you send the request. We will confirm which times are available before anything is booked."],
     ],
   ],
-  brampton: [
-    "Whole-home carpet cleaning in Brampton. Share a room list and we will set a sensible order for a busy family house, with one clear quote for everything.",
-    "Five bedrooms, two family rooms, a landing and a basement add up quickly. A simple room list turns a daunting job into a one-page quote.",
-    [
-      ["How to write a room list", "Go floor by floor with your phone. For each space, note the rough size, whether it is furnished, and anything that worries you. 'Back bedroom, medium, bunk beds, marker near window' tells us far more than 'bedroom'. Photos of the two worst areas are plenty.", "Larger homes in Castlemore and Vales of Castlemore can have more than one carpeted family space. Mark the one your family really uses. It will need the most time, and the others may only need a light clean."],
-      ["Shoes off, oils still on", "A no-shoes household keeps out grit, which is excellent for carpet. Bare feet do leave skin oils, and those slowly attract dust and darken the path from bed to door. Washable socks or slippers make a real difference. Soil held by oil also needs longer pre-treatment than dry dirt does, so it helps us to know your house rule."],
-    ],
-    ["A floor-by-floor list of carpeted rooms", "Which rooms must be ready by bedtime", "Beds or wardrobes that cannot be moved"],
-    [
-      ["Can a five-bedroom house be cleaned in one day?", "Often, depending on furniture, soil and stairs. If it would mean rushing, we will suggest two visits and tell you which floor to start with."],
-      ["Should we move out for the day?", "There is no need. Pick one uncarpeted area, such as the kitchen, as a base and we will work around it."],
-    ],
-  ],
-  toronto: [
-    "Carpet cleaning in Toronto for finished basements, bedrooms and rental suites, with parking and access sorted out before the visit. Free quotes.",
-    "Toronto houses tend to keep their carpet in the place that dries slowest: the basement. Getting that right is mostly about air, not effort.",
-    [
-      ["Below-grade carpet in old foundations", "Basements in East York bungalows and downtown semis were often finished long after the house was built. Before cleaning, we ask about past seepage, backed-up drains and that corner which always feels cool. If carpet has been wet from below, it needs the moisture problem fixed, not a surface clean.", "Where the floor is dry and sound, we keep passes light, extract thoroughly, and ask you to run a dehumidifier for a day. Small basement windows do very little in July."],
-      ["Getting equipment through the door", "Side entrances, shared driveways and low basement stairs are normal here. A photo of the route in, with the tightest corner visible, saves a lot of guessing. If you share an entry with neighbours, warn them about hoses and a propped-open door."],
-    ],
-    ["Photo of the entry route and tightest turn", "Any history of water in the basement", "Nearest legal parking and its time limit"],
-    [
-      ["Can you clean carpet after a basement flood?", "Not as a substitute for water damage restoration. Flooded carpet and pad need prompt professional drying or removal. Once the space has been dried and cleared, we can talk about cleaning carpet that remains."],
-      ["Do you come to Toronto for one room?", "Possibly. As we travel from Hamilton, grouping a room with stairs, a rug or a sofa usually makes it easier to offer you a date."],
-    ],
-  ],
-  milton: [
-    "First professional carpet cleaning for newer Milton homes: warranty basics, builder carpet advice and careful handling of traffic lanes. Free quote.",
-    "The first professional clean is the one people put off longest. In a newer Milton house, it is also the one that does the most for how the carpet ages.",
-    [
-      ["Check the warranty before the calendar", "Some carpet warranties ask for professional cleaning at set intervals, along with receipts. Builder carpet paperwork is often in the closing binder from your purchase. Look for the cleaning clause, the interval and the accepted method, then send us the wording if anything is unclear.", "Even with no warranty, keep your invoice. It is useful when you sell, and it tells the next cleaner what has been done."],
-      ["Read the corner, then the hallway", "Compare the carpet in the corner of a bedroom with the middle of the upstairs hall. If the colour differs but the texture is the same, that is soil and cleaning should help. If the hall fibres look frayed or stay flat after brushing, that is wear. Homes in Coates and Willmott with young carpet are more often in the first group, which is the right time to act."],
-    ],
-    ["Year the home was built", "Warranty cleaning terms, if you have them", "Photo comparing a corner with the hallway"],
-    [
-      ["Does cleaning void a carpet warranty?", "Suitable professional cleaning normally does not, and some warranties require it. Conditions differ by manufacturer, so check your document and keep the receipt."],
-      ["Can new-carpet smell be cleaned away?", "That smell comes from the materials and fades with ventilation. Cleaning is not the answer. Open the windows, run the furnace fan and give it some time."],
-    ],
-  ],
   "st-catharines": [
     "Carpet cleaning in St. Catharines for well-kept older carpet, bungalows and homes headed to market. Honest advice on what is worth cleaning. Free quote.",
     "Some of the best carpet in St. Catharines is older than the people walking on it. Dense, well-made broadloom can be worth keeping, provided the backing has held up.",
@@ -181,6 +168,45 @@ export const carpetCleaning: LocalEntries = {
     [
       ["How often should a lightly used home be cleaned?", "There is no single rule. Many quiet rooms can go well beyond a year, while the entry and main walkway may need attention sooner. We can look at it and suggest an interval."],
       ["Can furniture stain damp carpet?", "Yes. Wood finishes and metal feet can leave marks while the pile is wet. That is why we use protective tabs, and why you should leave them in place until everything is dry."],
+    ],
+  ],
+  lincoln: [
+    "Carpet cleaning in Lincoln for Beamsville townhomes, Vineland family homes and Jordan farmhouses. Rooms from $69, $129 minimum. Mobile service.",
+    "A Beamsville townhome and a Jordan farmhouse can be ten minutes apart, but their carpet needs are not alike. A good visit starts with knowing which one you have.",
+    [
+      ["Townhomes: small rooms, busy stairs", "Newer townhomes usually have three bedrooms upstairs, a short hall and the stairs. The bedrooms are standard rooms, from $69 for one to $179 for three. Add the hall at $39 and the stairs at $79 and it comes to $297, which is why the Carpet and Stairs package at $269 suits so many townhomes."],
+      ["Farmhouses: older carpet, careful checks", "In older farmhouses, carpet may have been laid years ago over wood floors. Older carpet can still clean well if the backing is sound. If it is brittle or the pile is worn through, we will tell you before you pay to clean it."],
+    ],
+    ["Type of home and number of carpeted rooms", "Age of the carpet, if known", "Stairs and halls to include"],
+    [
+      ["Is cleaning old farmhouse carpet worth it?", "Often, if the fibres and backing are sound. If not, we will tell you honestly so you can decide whether to replace it."],
+      ["Do you come to Vineland Station and Campden?", "Yes, along with the rest of Lincoln. Mention your community when you book."],
+    ],
+  ],
+  welland: [
+    "Carpet cleaning in Welland for bungalows, finished basements and rentals. Rooms from $69, oversized rooms $99. Mobile service across Niagara.",
+    "A Welland bungalow often keeps its carpet in two places: the bedrooms and the basement. They wear differently, and the basement needs more care when it comes to drying.",
+    [
+      ["Basement carpet", "Basements are cooler and damper than the rest of the house, so carpet dries more slowly there. We keep moisture low and extract thoroughly. Afterwards, run a dehumidifier and leave the door to the rest of the house open.", "Basement rooms are priced by size. Up to 150 sq. ft. is a standard room and up to 300 sq. ft. is an oversized room at $99. Larger open areas need a quote."],
+      ["Bungalow bedrooms", "Bungalow bedrooms tend to be modest in size and sit off one hall. Three standard rooms are $179 and the hall is $39. Moving small items and clearing under the beds lets us reach the edges, where dust builds up most."],
+    ],
+    ["Number of bedrooms", "Size of the basement area", "Any past water in the basement"],
+    [
+      ["Can you clean carpet that has been flooded?", "Not as a regular cleaning. Carpet that has been soaked needs water damage restoration first, which often includes replacing the pad."],
+      ["Will my basement smell after cleaning?", "It should not, if it dries well, and a dehumidifier helps. If there was a smell before, tell us. It may come from the pad or the floor below."],
+    ],
+  ],
+  "fort-erie": [
+    "Carpet cleaning in Fort Erie for beach homes, cottages and family houses in Ridgeway and Stevensville. Sand and grit removed first. Rooms from $69.",
+    "Sand is the hidden problem in Crystal Beach carpet. You cannot always see it, but it collects at the base of the pile and wears the fibres every time someone walks over it.",
+    [
+      ["Dry soil first", "Water turns sand into a paste that is hard to remove. We start with a thorough dry vacuum to lift as much as possible before any cleaning solution goes down. At home, a vacuum with a beater bar does more than a quick pass with a stick vacuum.", "Mats inside and outside each entrance, and a shoes-off rule, cut down the sand that reaches the carpet."],
+      ["Cottage bedrooms", "Cottage bedrooms are often small, with carpet that sees heavy summer use and then sits for months. Small rooms are standard rooms, from $69 for one to $179 for three. Air the cottage before we arrive, especially after the winter."],
+    ],
+    ["Number of rooms", "Whether the home is seasonal or year-round", "Any musty smell"],
+    [
+      ["Can you clean carpet in a cottage that has been closed all winter?", "Yes. Open it up for a day first if you can, so we can tell a closed-up smell from one that is in the carpet."],
+      ["Do you clean in Bridgeburg and the north end?", "Yes, along with the rest of Fort Erie."],
     ],
   ],
   kitchener: [

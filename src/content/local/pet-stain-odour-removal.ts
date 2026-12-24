@@ -66,6 +66,32 @@ export const petStainOdour: LocalEntries = {
       ["Are pee pads on carpet a problem?", "They leak at the edges and slide. Put them on a waterproof tray on a hard floor, as far from the carpet as you can manage."],
     ],
   ],
+  binbrook: [
+    "Pet stain and odour treatment in Binbrook homes with dogs, cats and young carpet. Pet enzyme treatment $39 per affected area. Honest assessment first.",
+    "A new puppy and new carpet arrive in many Binbrook homes at about the same time. The first months decide how well that carpet survives.",
+    [
+      ["Catch accidents before they reach the pad", "Urine soaks through carpet into the underpad. Blotting the top only deals with part of it. Blot with plain water and paper towel, pressing hard, and avoid scented sprays, which cover the smell for you but not for the dog.", "We treat each affected area with an enzyme treatment that breaks down urine, at $39 per area. Older spots that soaked the pad may improve rather than disappear."],
+      ["Mudroom and back-door traffic", "Homes near open fields bring in a lot of dirt on paws. A boot tray and an old towel by the back door catch most of it. Where pet hair has built up in the carpet, excessive pet hair removal is $29 per room."],
+    ],
+    ["Number of spots, with a rough map", "How old they are", "Products already used"],
+    [
+      ["Will the smell come back in humid weather?", "If urine reached the pad, it can. We tell you what we find, and odour treatment at $35 per room helps with what remains."],
+      ["Is it safe for pets after treatment?", "Keep pets off the area until it is dry. We will tell you how long that is likely to take."],
+    ],
+  ],
+  caledonia: [
+    "Pet stain and odour treatment in Caledonia, from indoor cats to farm dogs. Enzyme treatment $39 per affected area, odour treatment $35 per room.",
+    "On a rural property near Caledonia, dogs come in and out all day. Accidents, wet fur and outdoor smells all end up in the carpet.",
+    [
+      ["Wet dogs and carpet", "A wet dog brings water and mud onto carpet and furniture, and once dry it often leaves a doggy smell in the room. A towel by the door and a regular brushing outside help a lot. When the smell lingers, odour treatment is $35 per room or item.", "Hair worked into the carpet pile is hard to vacuum up. Excessive pet hair removal is $29 per room."],
+      ["Cat spots on upper floors", "Cats often choose the same corner again and again, usually somewhere quiet upstairs. Shine a UV flashlight across the carpet at night to find old spots, and mark them. We treat each affected area for $39. Spots that have soaked into the pad may improve rather than disappear."],
+    ],
+    ["Number and location of spots", "Type of pet", "How long the problem has existed"],
+    [
+      ["Will cleaning stop my cat using the same spot?", "Removing the smell helps, but it does not change a habit on its own. A vet can rule out a health reason."],
+      ["Do you clean kennel or barn areas?", "No. We clean carpet and upholstery inside the home."],
+    ],
+  ],
   burlington: [
     "Selling a Burlington home with pets? Pet odour and stain treatment before showings, with realistic timing and clear expectations. Free quotes.",
     "Buyers notice a pet smell within three steps of the door, and you stopped noticing it two dogs ago.",
@@ -105,45 +131,6 @@ export const petStainOdour: LocalEntries = {
       ["Will my unit smell worse during treatment?", "It can for a short while, as moisture wakes up old residue. It should ease as the area dries. Good ventilation makes it shorter."],
     ],
   ],
-  brampton: [
-    "Pet odour and stain treatment in Brampton basements, stairs and family rooms. Map the spots, set priorities and get a free quote for the lot.",
-    "The dog lives in the basement during the day. Nobody goes down until evening, which gives an accident eight quiet hours to settle in.",
-    [
-      ["Draw a map", "Sketch the room and mark each spot you know of with a number. Add doors, the dog bed, the water bowl and the stairs. Patterns show up quickly: by the door means waiting to go out, along a wall means marking, in one corner means a habit. Send us a photo of the sketch with your request.", "Then set priorities. Treat the spots on the daily route first, as these affect the most people."],
-      ["Help the dog, help the carpet", "Larger breeds left for a full workday may simply not be able to wait. A midday visit from a relative or neighbour saves more carpet than any treatment. Check for a lingering scent near the basement door as well. If guests or grandparents are coming to stay downstairs, get it treated at least a week before so the room can air."],
-    ],
-    ["Sketch or photo with numbered spots", "Hours the dog spends alone downstairs", "Guests or family moving into the space"],
-    [
-      ["How do you price several pet spots?", "Pet enzyme stain treatment is $39 per affected area, on top of cleaning the room or item. The map helps us count the areas, so your estimate is right from the start."],
-      ["Can basement carpet with pet urine be saved?", "Sometimes. Light or recent spots may respond. If accidents have been regular for years, replacing carpet and pad is often the better use of money."],
-    ],
-  ],
-  toronto: [
-    "Toronto pet stain and odour treatment for apartments, rentals and semis. Small spaces, big smells and lease questions handled calmly. Free quotes.",
-    "In a small apartment there is no far end of the house. If the couch smells of cat, the whole home smells of cat.",
-    [
-      ["Find which fabric is holding it", "Shut each room for a few hours, then open them one after another and take the first breath at floor level. Do the same with the sofa cushions, away from the frame. Air circulates so freely in a small space that people often blame the carpet when the real source is a chair, a dog bed or the closet floor.", "Wash all pet bedding in hot water first. You may have solved it for the price of a laundry load."],
-      ["Pets and rentals", "Ontario's tenancy rules limit no-pet clauses, but tenants are still responsible for damage beyond normal wear. If there is a stain, dealing with it early is better than arguing at move-out. Take photos before and after. If you are the landlord, inspect when the unit is empty, because furniture hides favourite corners."],
-    ],
-    ["Result of the closed-room test", "Carpet, sofa or both", "Parking and floor level"],
-    [
-      ["Can you treat a sofa and a carpet together?", "Yes, and in a small home it is worthwhile. Leaving one source untreated can make the other seem as though it did not work."],
-      ["Do I need my landlord's permission for cleaning?", "Not normally for ordinary cleaning inside your own unit, but check the building rules on contractors. Lifting carpet or pad is different, and needs the owner's agreement."],
-    ],
-  ],
-  milton: [
-    "New puppy or kitten in Milton? Protect nearly new carpet with early pet stain treatment and practical habits. Free quotes and frank opinions.",
-    "The carpet is three years old. The puppy is nine weeks old. You would like them both to make it to ten.",
-    [
-      ["Newer carpet has an advantage", "Solution-dyed and factory-treated synthetic carpet, common in newer houses, resists colour change for a while. Liquid tends to bead briefly before it sinks. If you get there in the first minute or two, you can stop most of it. Keep a roll of towels on every floor, and not only in the kitchen.", "That protection weakens with time, traffic and harsh cleaners. After a year of accidents and sprays, do not count on it."],
-      ["Yards that are not ready", "If your backyard is still mud or fresh sod, the puppy may prefer the carpet. A patch of gravel or a tray of real turf gives a clear signal of where to go. Young trees and fences will come. Until they do, take the dog to the same outdoor spot each time, and reward it there, not once it is back indoors."],
-    ],
-    ["Carpet age, and any stain-resist brand", "Where accidents happen most", "Fenced yard or not yet"],
-    [
-      ["Does stain-resistant carpet resist pet urine?", "Partly. The fibre may not discolour, but liquid still passes through to the pad, and that is where odour begins."],
-      ["Should I have the carpet treated with a protector?", "We do not offer that service at the moment. Good blotting and gates do most of the work during puppy months."],
-    ],
-  ],
   "st-catharines": [
     "Senior dog or cat accidents in St. Catharines? Kind, practical pet stain and odour treatment for carpet and favourite chairs. Quotes are free.",
     "He is fourteen. He has earned the spot by the fireplace, and if he sometimes doesn't make it to the door, nobody is going to scold him.",
@@ -181,6 +168,45 @@ export const petStainOdour: LocalEntries = {
     [
       ["Can black urine stains be taken out of hardwood?", "That is a job for a floor refinisher. Sanding may help, while deep marks may need boards replaced. We treat only the carpet and upholstery."],
       ["Is it safe to use vinegar on a good rug?", "We suggest not. Acid can shift some dyes and etch certain finishes. Blot with cool water and take advice first."],
+    ],
+  ],
+  lincoln: [
+    "Pet stain and odour treatment in Lincoln, from farm dogs to indoor cats. Enzyme treatment $39 per area, odour treatment $35. Assessed first.",
+    "Dogs in Lincoln often split their time between the house and the fields. That means mud, wet fur and the occasional accident indoors.",
+    [
+      ["Accidents on carpet", "Fresh accidents are much easier to treat than old ones. Blot with paper towel, rinse with a little cold water and blot again. Avoid strong household cleaners and heat, which can set the stain and the smell.", "We treat each affected area with an enzyme treatment at $39 per area. Older stains that reached the pad may improve rather than disappear."],
+      ["Seasonal smells", "Old pet spots can smell worse in warm, humid weather. If the smell shows up in summer, note where it is strongest. Odour treatment is $35 per room or item."],
+    ],
+    ["Number of spots and where they are", "Type of pet", "When the smell is strongest"],
+    [
+      ["Can you remove pet hair from carpet?", "Normal hair is part of preparation. For heavy build-up, excessive pet hair removal is $29 per room."],
+      ["Do I need to keep pets away during cleaning?", "Yes, please keep them in another room until the carpet is dry."],
+    ],
+  ],
+  welland: [
+    "Pet stain and odour treatment in Welland for older carpet, basements and rentals. Enzyme treatment $39 per affected area. Assessed first.",
+    "When you move into an older Welland home, you sometimes inherit more than the carpet. Pet odours from previous owners can stay in the pad for years.",
+    [
+      ["Odours that came with the house", "If a room smells when it is warm or humid, old pet accidents may be the reason. Look for faint rings or darker patches, especially in corners and near doors. A UV flashlight at night helps find them.", "Enzyme treatment is $39 per affected area and odour treatment $35 per room. If urine soaked deep into the pad or the floor, the smell may improve but not go away, and replacing the pad may be the only full fix."],
+      ["Basement pet areas", "Basements are often where pets sleep or play, and cooler, damper air can make smells last longer. Run a dehumidifier and keep the area dry after treatment."],
+    ],
+    ["Where the smell is strongest", "Whether the spots are old or new", "Rooms affected"],
+    [
+      ["Can you tell if the smell is coming from the pad?", "Often. We check the area and tell you what we find before treating it."],
+      ["Do I need to replace the carpet?", "Not always. If the pad or subfloor is soaked, replacing those parts may be the only way to remove the smell."],
+    ],
+  ],
+  "fort-erie": [
+    "Pet stain and odour treatment in Fort Erie for beach dogs, cottages and family homes. Enzyme treatment $39 per area, pet hair removal $29.",
+    "Dogs love the beach, and they bring it home with them. Wet fur, sand and the smell of the lake end up in carpet and couches.",
+    [
+      ["Wet dog smell", "When a damp dog lies on carpet or a couch, oils from its coat are left behind. The smell builds up over time, especially in humid weather. Drying the dog well before it comes in, and washing its bedding often, help a lot.", "Odour treatment is $35 per room or item, and excessive pet hair removal is $29."],
+      ["Accidents and old spots", "Fresh accidents are easier to treat. We use an enzyme treatment on each affected area at $39. Older spots that reached the pad may improve rather than disappear."],
+    ],
+    ["Type of pet", "Rooms and furniture affected", "Spots and odours to point out"],
+    [
+      ["Can you remove sand and hair at the same time?", "Yes. Dry soil and hair are removed first, before cleaning."],
+      ["Is the treatment safe for my dog?", "Keep pets away from the area until it is dry."],
     ],
   ],
   kitchener: [

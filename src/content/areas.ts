@@ -6,7 +6,7 @@ export type Area = {
   slug: string;
   name: string;
   region: Region;
-  /** schema.org type. Stoney Creek, Ancaster and Dundas are communities within the City of Hamilton. */
+  /** schema.org type. Stoney Creek, Ancaster, Dundas and Binbrook are communities within the City of Hamilton; Caledonia is in Haldimand County. */
   placeType: "City" | "Place";
   /** Priority areas are surfaced first in navigation and the footer. */
   priority?: boolean;
@@ -23,8 +23,8 @@ export type Area = {
 };
 
 export const regions: { id: Region; name: string }[] = [
-  { id: "hamilton", name: "Hamilton Region" },
-  { id: "gta", name: "Greater Toronto Area" },
+  { id: "hamilton", name: "Hamilton & Area" },
+  { id: "gta", name: "Halton & Peel" },
   { id: "niagara", name: "Niagara Region" },
   { id: "waterloo", name: "Waterloo Region & Area" },
 ];
@@ -75,7 +75,7 @@ export const areas: Area[] = [
       { q: "Do you serve both the Mountain and the lower city?", a: "Yes. We cover all of Hamilton, including the Mountain, downtown, the east and west ends, and surrounding communities such as Stoney Creek, Ancaster, Dundas and Waterdown." },
       { q: "Can you clean a rental between tenants in Hamilton?", a: "Yes. Request a date as early as you can, particularly around the end of April and the end of August when many leases change over, and let us know who will provide access." },
     ],
-    nearby: ["stoney-creek", "ancaster", "dundas", "burlington"],
+    nearby: ["stoney-creek", "ancaster", "dundas", "burlington", "binbrook"],
   },
   {
     slug: "stoney-creek",
@@ -115,7 +115,7 @@ export const areas: Area[] = [
       { q: "Do you go as far as Winona and Fifty Point?", a: "Yes. We cover Stoney Creek from the Hamilton side through Winona and Fifty Point, and continue on to Grimsby." },
       { q: "Can you clean all the stairs in a three-storey townhouse?", a: "Yes. Count the carpeted steps on every flight, including any down to the basement or garage level, and add the landings. That gives us what we need to quote it." },
     ],
-    nearby: ["hamilton", "grimsby", "burlington", "ancaster"],
+    nearby: ["hamilton", "binbrook", "grimsby", "burlington"],
   },
   {
     slug: "ancaster",
@@ -232,7 +232,85 @@ export const areas: Area[] = [
       { q: "Is Grimsby within your regular service area?", a: "Yes. Grimsby is a short drive along the QEW from Hamilton and is part of our regular area." },
       { q: "Can you combine a bedroom carpet, a sofa and a mattress?", a: "Yes, combined visits are common and efficient. Select each service in the form and we will quote them together." },
     ],
-    nearby: ["stoney-creek", "st-catharines", "hamilton", "niagara-on-the-lake"],
+    nearby: ["stoney-creek", "lincoln", "st-catharines", "hamilton"],
+  },
+  {
+    slug: "binbrook",
+    name: "Binbrook",
+    region: "hamilton",
+    placeType: "Place",
+    metaTitle: "Binbrook Carpet & Furniture Cleaning Services | Ironmark",
+    metaDescription:
+      "Carpet, stair, sofa and mattress cleaning in Binbrook and Glanbrook, from new subdivisions to rural homes off Highway 56. Fixed prices, mobile service.",
+    h1: "Carpet and Upholstery Cleaning in Binbrook",
+    intro:
+      "Binbrook has grown from a farm village into one of Hamilton's busiest new-home communities. Much of its carpet is still young, and looking after it early pays off.",
+    sections: [
+      {
+        heading: "New subdivisions, young carpet",
+        paragraphs: [
+          "Many Binbrook homes were built in the last twenty years, with builder-grade carpet on the stairs, the upper hall and the bedrooms. That carpet is usually a synthetic that cleans well, but it flattens quickly in the traffic lanes if grit is left to work at the base of the pile.",
+          "A first clean in the second or third year, before the lanes set, keeps those floors looking newer for longer. The stairs and the upper hall are usually the place to start.",
+        ],
+      },
+      {
+        heading: "Farm lanes, fields and the edge of town",
+        paragraphs: [
+          "Beyond the newer streets, Glanbrook is still farm country. Homes on rural lots bring in field dust in summer and mud in spring, and a back entry or mudroom often takes the worst of it.",
+          "Tell us about long driveways, gates or dogs on the property, and where we can park close to the door.",
+        ],
+      },
+    ],
+    neighbourhoods: ["Binbrook Village", "Glanbrook", "Mount Hope", "Hannon", "Woodburn"],
+    highlights: [
+      { service: "stair-cleaning", reason: "Builder carpet on stairs flattens first in newer homes." },
+      { service: "sofa-couch-cleaning", reason: "Family sectionals in open-plan main floors." },
+      { service: "carpet-cleaning", reason: "Upper halls and bedrooms, before traffic lanes set in." },
+    ],
+    faqs: [
+      { q: "Do you come out to Binbrook?", a: "Yes. Binbrook is part of the City of Hamilton, and it is a straightforward drive from our base in east Hamilton." },
+      { q: "Do you clean rural homes around Glanbrook?", a: "Yes, including farmhouses and homes on larger lots near Woodburn and Mount Hope. Let us know about the driveway and parking when you book." },
+    ],
+    nearby: ["stoney-creek", "hamilton", "caledonia"],
+  },
+  {
+    slug: "caledonia",
+    name: "Caledonia",
+    region: "hamilton",
+    placeType: "Place",
+    metaTitle: "Caledonia Carpet & Furniture Cleaning Services | Ironmark",
+    metaDescription:
+      "Carpet, couch, stair and rug cleaning in Caledonia and nearby Haldimand County, from homes near the Grand River to rural properties. Fixed prices.",
+    h1: "Carpet and Upholstery Cleaning in Caledonia",
+    intro:
+      "Caledonia sits on the Grand River, a short drive south of Hamilton along Highway 6. It mixes older homes near the main street, newer subdivisions and rural properties across Haldimand County.",
+    sections: [
+      {
+        heading: "Older homes near the river",
+        paragraphs: [
+          "Houses near downtown and Argyle Street often have narrow staircases, a carpeted bedroom or two upstairs and hardwood or vinyl below. Compact tools make the stairs and the smaller rooms manageable.",
+          "Homes close to the river can feel damp in summer. A dehumidifier or air conditioning helps carpet dry after cleaning, and helps it stay fresh between cleans.",
+        ],
+      },
+      {
+        heading: "Newer streets and country properties",
+        paragraphs: [
+          "Newer homes on the edges of town tend to have full carpeted upper floors and finished basements. Rural properties have their own challenges: gravel driveways, farm dust and a lot of boots by the back door.",
+          "Let us know about long driveways or gates when you book, so we can park close to the entrance.",
+        ],
+      },
+    ],
+    neighbourhoods: ["Downtown Caledonia", "York", "Cayuga", "Hagersville", "Haldimand County"],
+    highlights: [
+      { service: "stair-cleaning", reason: "Narrow stairs in older homes near the main street." },
+      { service: "pet-stain-odour-removal", reason: "Farm dogs and indoor cats on carpeted upper floors." },
+      { service: "area-rug-cleaning", reason: "Rugs over hardwood and vinyl in older houses." },
+    ],
+    faqs: [
+      { q: "Do you travel to Caledonia?", a: "Yes. Caledonia is a straightforward drive south from Hamilton on Highway 6, and we serve nearby Haldimand County communities too." },
+      { q: "Can you clean a farmhouse or rural home?", a: "Yes. Tell us about the driveway, parking and any animals on the property, and we will plan the visit around them." },
+    ],
+    nearby: ["binbrook", "hamilton", "brantford"],
   },
   {
     slug: "burlington",
@@ -272,7 +350,7 @@ export const areas: Area[] = [
       { q: "Do you clean condos in downtown Burlington?", a: "Yes. Let us know about parking, elevator bookings and any hours your building sets for contractors, so we can schedule around them." },
       { q: "How far ahead of a home sale should I book?", a: "Aim for two to three days before photos or the first showing. That leaves time for drying and for putting furniture back." },
     ],
-    nearby: ["hamilton", "oakville", "milton", "stoney-creek"],
+    nearby: ["hamilton", "oakville", "stoney-creek", "dundas"],
   },
   {
     slug: "oakville",
@@ -311,7 +389,7 @@ export const areas: Area[] = [
       { q: "Can you clean wool carpet?", a: "Often, yes. Wool needs a gentler approach with suitable products and limited moisture. Tell us it is wool when you request your quote so we can plan for it." },
       { q: "My rug might be viscose. How can I tell?", a: "Check the label for viscose, rayon, bamboo silk, art silk or Tencel. A very shiny rug that feels cool and crushes easily is another clue. Send us photos before anyone puts water on it." },
     ],
-    nearby: ["burlington", "mississauga", "milton", "toronto"],
+    nearby: ["burlington", "mississauga"],
   },
   {
     slug: "mississauga",
@@ -350,124 +428,7 @@ export const areas: Area[] = [
       { q: "What do you need to know about my condo building?", a: "Parking, buzzer or concierge instructions, elevator booking rules, permitted work hours and any documents your management requires from contractors. Please check these before the appointment is confirmed." },
       { q: "Can bedrooms be dry by the same evening?", a: "Often, if we start with the bedrooms early in the day and there is good airflow. Thick carpet, humidity and heavy soil all add time, so we cannot promise an exact hour." },
     ],
-    nearby: ["oakville", "brampton", "toronto", "milton"],
-  },
-  {
-    slug: "brampton",
-    name: "Brampton",
-    region: "gta",
-    placeType: "City",
-    metaTitle: "Brampton Carpet & Furniture Cleaning Services | Ironmark",
-    metaDescription:
-      "Carpet, stair, sofa and mattress cleaning for busy Brampton households. Get several rooms and pieces quoted together, with a clear scope and no guesswork.",
-    h1: "Carpet and Upholstery Cleaning in Brampton",
-    intro:
-      "Full houses are hard on carpets and couches. We clean for busy and multi-generational households, and quote everything on the list together.",
-    sections: [
-      {
-        heading: "When the whole family is home",
-        paragraphs: [
-          "Larger detached homes in Castlemore, Springdale and Heart Lake often have several bedrooms, two living areas and a finished basement, all in daily use. The carpet between the kitchen, the stairs and the family room takes the worst of it.",
-          "We can order the work around your household, for example bedrooms first, then stairs, then main-floor furniture, so there is always a dry place for people to be.",
-        ],
-      },
-      {
-        heading: "Cooking oils, spices and fabric",
-        paragraphs: [
-          "Open kitchens are great for family meals and tough on nearby upholstery. Airborne oil settles on fabric and holds dust, and spices such as turmeric can dye fibres quickly. Blot a turmeric spill straight away, do not rub it, and keep it out of heat. Older turmeric stains may not come out completely.",
-          "Getting ready for a wedding, Diwali, Eid or a houseful of guests? Request your date early and leave a day or two for drying and rearranging.",
-        ],
-      },
-    ],
-    neighbourhoods: ["Bramalea", "Heart Lake", "Springdale", "Castlemore", "Mount Pleasant", "Downtown Brampton", "Fletcher's Meadow", "Credit Valley"],
-    highlights: [
-      { service: "sofa-couch-cleaning", reason: "Large sectionals and sofa sets that see constant use." },
-      { service: "carpet-cleaning", reason: "Multi-bedroom homes, quoted as one job." },
-      { service: "stair-cleaning", reason: "The busiest carpet in a full house." },
-    ],
-    faqs: [
-      { q: "Can you clean a three-piece sofa set in one visit?", a: "Yes. Tell us the number of seats on each piece and attach a photo. If you want dining chairs or carpets done too, add them to the same request." },
-      { q: "Can turmeric or oil stains be removed?", a: "Sometimes. Fresh oil spots often improve. Turmeric is a strong natural dye, and older marks can be permanent. We test and give you our opinion before treating." },
-    ],
-    nearby: ["mississauga", "toronto", "milton", "oakville"],
-  },
-  {
-    slug: "toronto",
-    name: "Toronto",
-    region: "gta",
-    placeType: "City",
-    metaTitle: "Toronto Carpet & Furniture Cleaning Services | Ironmark",
-    metaDescription:
-      "Carpet, rug, couch and mattress cleaning in Toronto houses, apartments and condos. Share your parking and access details and get a free quote.",
-    h1: "Carpet and Upholstery Cleaning in Toronto",
-    intro:
-      "Narrow semis, walk-ups and towers all come with access questions. Sort those out early and the cleaning itself is the simple part.",
-    sections: [
-      {
-        heading: "Plan the access, then the cleaning",
-        paragraphs: [
-          "Street parking on many Toronto blocks is by permit or timed, and condo loading areas usually need to be booked. When you request a quote, tell us the nearest place we can legally park, how many flights of stairs there are, and whether an elevator must be reserved.",
-          "Because we travel in from Hamilton, Toronto appointments work best when several items are grouped in one visit: the rug and the sofa, or the stairs and two bedrooms.",
-        ],
-      },
-      {
-        heading: "Small spaces work harder",
-        paragraphs: [
-          "In a one-bedroom apartment, the sofa may be the office, the dining room and the guest bed. Fabric that gets that much use picks up body oils and food quickly, so it usually shows the benefit of a clean.",
-          "In Victorian and Edwardian semis, the stairs are typically steep and tight to the wall. In Etobicoke, North York and Scarborough, finished basements are more common, and we plan extra airflow for drying below grade.",
-        ],
-      },
-    ],
-    neighbourhoods: ["Downtown", "Etobicoke", "North York", "Scarborough", "East York", "The Beaches", "High Park", "Leslieville"],
-    highlights: [
-      { service: "sofa-couch-cleaning", reason: "The hardest-working piece of furniture in a smaller home." },
-      { service: "area-rug-cleaning", reason: "Rugs over hard floors are the norm in condos and semis." },
-      { service: "mattress-cleaning", reason: "Cleaned in the bedroom, with nothing to carry down a walk-up." },
-    ],
-    faqs: [
-      { q: "Do you serve all of Toronto?", a: "We take requests from across the city, including Etobicoke, North York, Scarborough, East York and downtown. We confirm availability once we know your location and what you need cleaned." },
-      { q: "What if there is no parking near my building?", a: "Tell us when you request the quote. Visitor parking, a loading zone or a short-term street spot can all work, but we need to know before we confirm the appointment." },
-    ],
-    nearby: ["mississauga", "brampton", "oakville", "milton"],
-  },
-  {
-    slug: "milton",
-    name: "Milton",
-    region: "gta",
-    placeType: "City",
-    metaTitle: "Milton Carpet & Furniture Cleaning Services | Ironmark",
-    metaDescription:
-      "Carpet, stair and couch cleaning for Milton's growing neighbourhoods. Practical care for family homes and newer carpet. Request a free quote online.",
-    h1: "Carpet and Upholstery Cleaning in Milton",
-    intro:
-      "Milton has grown fast, and a lot of its carpet is now old enough for a first or second professional cleaning. Here is how to get the most from it.",
-    sections: [
-      {
-        heading: "Looking after builder-grade carpet",
-        paragraphs: [
-          "Many homes in Beaty, Harrison, Scott and Willmott came with standard builder carpet on the stairs and in the bedrooms. It is generally a low-cost synthetic that cleans well but crushes easily, so the earlier you deal with embedded grit, the better it holds up.",
-          "Have the carpet cleaned before the traffic lanes turn permanently grey. Once the fibre itself is scratched and flattened, cleaning lifts the soil but cannot undo the wear.",
-        ],
-      },
-      {
-        heading: "Construction dust and young families",
-        paragraphs: [
-          "Living beside an active building phase means fine dust on shoes, strollers and paws. A good mat inside and out, shoes off at the door and frequent vacuuming prevent a surprising amount of it from settling in.",
-          "With small children, food and juice are the usual suspects. Make a note of what was spilled and what you used on it. It helps us choose the right treatment.",
-        ],
-      },
-    ],
-    neighbourhoods: ["Old Milton", "Dempsey", "Beaty", "Harrison", "Scott", "Willmott", "Timberlea", "Coates"],
-    highlights: [
-      { service: "stair-cleaning", reason: "Builder carpet on stairs shows wear sooner than anywhere else." },
-      { service: "carpet-cleaning", reason: "Regular care helps newer synthetic carpet last." },
-      { service: "sofa-couch-cleaning", reason: "Family-room sectionals with juice, crumbs and everything else." },
-    ],
-    faqs: [
-      { q: "My house is only a few years old. Does the carpet need cleaning?", a: "If the stairs or hallways look duller than the edges of the room, it is a good time. Check your carpet warranty too, since some require professional cleaning at set intervals with proof of service." },
-      { q: "Can you clean carpet after a renovation?", a: "Yes, once the work is finished. Have loose drywall dust vacuumed up first, ideally with a HEPA-filtered vacuum, and tell us about it so we can plan the dry soil removal properly." },
-    ],
-    nearby: ["oakville", "burlington", "mississauga", "guelph"],
+    nearby: ["oakville", "burlington"],
   },
   {
     slug: "st-catharines",
@@ -506,7 +467,7 @@ export const areas: Area[] = [
       { q: "Can you work around a lease turnover date?", a: "We will do our best. Turnover dates are popular, so send your request early and tell us exactly when the unit will be empty and who can let us in." },
       { q: "Can I get separate prices for the carpet and the furniture?", a: "Yes. Ask for an itemized quote in the notes and we will list each part on its own line." },
     ],
-    nearby: ["niagara-falls", "niagara-on-the-lake", "grimsby", "stoney-creek"],
+    nearby: ["niagara-on-the-lake", "niagara-falls", "lincoln", "welland"],
   },
   {
     slug: "niagara-falls",
@@ -545,7 +506,7 @@ export const areas: Area[] = [
       { q: "Can you clean an Airbnb or vacation rental?", a: "Yes, for residential units. Tell us the check-out and next check-in dates so we can advise whether there is enough drying time in between." },
       { q: "How do I get winter salt out of the entrance carpet?", a: "Let it dry, vacuum thoroughly, then blot with a little cool water and a clean cloth. Avoid soaking it. If residue comes back, it is ready for a proper clean." },
     ],
-    nearby: ["niagara-on-the-lake", "st-catharines", "grimsby", "stoney-creek"],
+    nearby: ["niagara-on-the-lake", "st-catharines", "welland", "fort-erie"],
   },
   {
     slug: "niagara-on-the-lake",
@@ -584,7 +545,124 @@ export const areas: Area[] = [
       { q: "Can red wine be removed from carpet?", a: "Often it can be reduced or removed if it is treated quickly. Wine that has dried, been scrubbed or been treated with the wrong product may leave a permanent mark. Tell us when it happened and what you have tried." },
       { q: "Do you clean for bed and breakfasts?", a: "We clean residential properties, and can look at guest rooms in a home-based B&B. Share the number of rooms and your quiet dates, and we will let you know." },
     ],
-    nearby: ["st-catharines", "niagara-falls", "grimsby", "stoney-creek"],
+    nearby: ["st-catharines", "niagara-falls", "fort-erie", "lincoln"],
+  },
+  {
+    slug: "lincoln",
+    name: "Lincoln",
+    region: "niagara",
+    placeType: "City",
+    metaTitle: "Lincoln Carpet & Furniture Cleaning Services | Ironmark",
+    metaDescription:
+      "Carpet, couch, rug and mattress cleaning in Lincoln, including Beamsville, Vineland and Jordan. Mobile service with fixed prices and free quotes.",
+    h1: "Carpet and Upholstery Cleaning in Lincoln",
+    intro:
+      "Lincoln stretches from the lake up the Escarpment, taking in Beamsville, Vineland and Jordan. It is wine and greenhouse country, with farmhouses, village homes and newer subdivisions side by side.",
+    sections: [
+      {
+        heading: "Beamsville's newer streets",
+        paragraphs: [
+          "Beamsville has grown with new townhomes and family houses. Many have carpeted bedrooms and stairs, and a finished basement that becomes the family room. That usually means stairs, an upper hall and a busy sectional.",
+          "If you live in a townhome complex, mention any visitor parking rules when you book.",
+        ],
+      },
+      {
+        heading: "Farmhouses, wineries and seasonal work",
+        paragraphs: [
+          "Around Vineland and Jordan, older farmhouses and village homes have their own character: narrow stairs, older fabric and area rugs over original floors. Harvest season brings mud, dust and long days.",
+          "If you work in the vineyards or greenhouses, tell us which days suit you and we will try to work around the harvest.",
+        ],
+      },
+    ],
+    neighbourhoods: ["Beamsville", "Vineland", "Jordan", "Jordan Station", "Campden", "Vineland Station"],
+    highlights: [
+      { service: "carpet-cleaning", reason: "Bedrooms and basements in Beamsville's newer homes." },
+      { service: "area-rug-cleaning", reason: "Rugs over original floors in village homes." },
+      { service: "upholstery-cleaning", reason: "Older chairs and heirloom fabric, tested first." },
+    ],
+    faqs: [
+      { q: "Do you serve all of Lincoln?", a: "Yes, including Beamsville, Vineland, Jordan and the rural areas on the Bench. Lincoln is just past Grimsby on the QEW." },
+      { q: "Can you clean a short-term rental or guest suite?", a: "Yes. Tell us your turnover dates and we will try to fit the cleaning in between guests, with time left for drying." },
+    ],
+    nearby: ["grimsby", "st-catharines", "welland"],
+  },
+  {
+    slug: "welland",
+    name: "Welland",
+    region: "niagara",
+    placeType: "City",
+    metaTitle: "Welland Carpet & Furniture Cleaning Services | Ironmark",
+    metaDescription:
+      "Carpet, couch, stair and mattress cleaning in Welland, from older homes near the canal to rentals near Niagara College. Fixed prices, mobile service.",
+    h1: "Carpet and Upholstery Cleaning in Welland",
+    intro:
+      "Welland grew up around the canal, and its streets show it: older brick homes near downtown, postwar bungalows, newer subdivisions and plenty of rentals near Niagara College.",
+    sections: [
+      {
+        heading: "Older homes and postwar bungalows",
+        paragraphs: [
+          "Many Welland homes were built in the middle of the last century. They often have one level of living space, carpeted bedrooms and a basement finished over the years. Basement carpet needs good drying, so we plan the airflow with you.",
+          "If the basement has ever taken on water, tell us when you book. It affects how we clean and what we can expect.",
+        ],
+      },
+      {
+        heading: "Student rentals and turnovers",
+        paragraphs: [
+          "Rentals near Niagara College turn over regularly, often at the end of the school year. Cleaning carpets and mattresses while the unit is empty makes the job quicker and the result more even.",
+          "Landlords and tenants can both book. Tell us whether the unit will be empty and who will let us in.",
+        ],
+      },
+    ],
+    neighbourhoods: ["Downtown Welland", "North Welland", "Dain City", "Crowland", "Cooks Mills", "Niagara College area"],
+    highlights: [
+      { service: "carpet-cleaning", reason: "Bungalow bedrooms and finished basements." },
+      { service: "mattress-cleaning", reason: "Rentals and student housing between leases." },
+      { service: "pet-stain-odour-removal", reason: "Older carpet with a pet history." },
+    ],
+    faqs: [
+      { q: "Do you serve all of Welland?", a: "Yes, from downtown and North Welland to Dain City and Cooks Mills. Welland is part of our regular Niagara area." },
+      { q: "Can you clean a rental between tenants?", a: "Yes. An empty unit is the best time. Tell us the move-out and move-in dates when you book." },
+    ],
+    nearby: ["st-catharines", "niagara-falls", "fort-erie", "lincoln"],
+  },
+  {
+    slug: "fort-erie",
+    name: "Fort Erie",
+    region: "niagara",
+    placeType: "City",
+    metaTitle: "Fort Erie Carpet & Furniture Cleaning Services | Ironmark",
+    metaDescription:
+      "Carpet, couch, rug and mattress cleaning in Fort Erie, Crystal Beach, Ridgeway and Stevensville, for beach homes, cottages and family homes. Fixed prices.",
+    h1: "Carpet and Upholstery Cleaning in Fort Erie",
+    intro:
+      "Fort Erie runs from the Peace Bridge along the Niagara River to the beaches of Lake Erie. Its homes range from older houses in the north end to cottages and year-round beach homes in Crystal Beach.",
+    sections: [
+      {
+        heading: "Beach homes and cottages",
+        paragraphs: [
+          "In Crystal Beach and along the lakeshore, sand comes indoors with every trip to the water. It settles deep in carpet and rugs, where it wears the fibres like sandpaper. Regular vacuuming, especially near the entrances, helps more than anything else.",
+          "Cottages that have been closed for the winter can smell musty. Air them out for a day or two before the cleaning.",
+        ],
+      },
+      {
+        heading: "Year-round homes and families",
+        paragraphs: [
+          "Ridgeway, Stevensville and the north end have family homes with carpeted bedrooms, basements and stairs. A combined visit for carpets, stairs and furniture is usually the most efficient choice.",
+          "Fort Erie is at the far end of our Niagara area, so a flexible date helps us fit you in sooner.",
+        ],
+      },
+    ],
+    neighbourhoods: ["Bridgeburg", "Crystal Beach", "Ridgeway", "Stevensville", "Douglastown", "Garrison Road"],
+    highlights: [
+      { service: "area-rug-cleaning", reason: "Sandy entry rugs in beach homes." },
+      { service: "mattress-cleaning", reason: "Cottage and rental beds before the season." },
+      { service: "carpet-cleaning", reason: "Family homes in Ridgeway and Stevensville." },
+    ],
+    faqs: [
+      { q: "Do you travel to Fort Erie?", a: "Yes, including Crystal Beach, Ridgeway and Stevensville. Booking a few days ahead, with a flexible date, helps us plan the route." },
+      { q: "Can you clean a cottage before the summer season?", a: "Yes. Spring is a popular time to clean cottages and rentals before guests arrive. Book early if you have a fixed opening date." },
+    ],
+    nearby: ["niagara-falls", "welland", "niagara-on-the-lake"],
   },
   {
     slug: "kitchener",
@@ -740,7 +818,7 @@ export const areas: Area[] = [
       { q: "Why does my carpet get dirty so quickly after I shampoo it?", a: "Leftover detergent is a common cause. It stays slightly sticky and holds on to soil from shoes and socks. Using less product and more rinsing helps, and hard water can make the problem worse." },
       { q: "Does hard water affect professional cleaning?", a: "It is something to account for, mainly in how products are chosen and how thoroughly the carpet is rinsed. Tell us if your home has a water softener." },
     ],
-    nearby: ["cambridge", "kitchener", "waterloo", "milton"],
+    nearby: ["cambridge", "kitchener", "waterloo"],
   },
   {
     slug: "brantford",
@@ -779,7 +857,7 @@ export const areas: Area[] = [
       { q: "Can you clean before I move in?", a: "Yes, and it is the best time. Send us your possession date and the date the movers arrive, and leave at least a day between the cleaning and the furniture if you can." },
       { q: "Do you serve Paris and other parts of Brant County?", a: "We consider requests from communities near Brantford. Enter your postal code in the quote form and we will confirm whether we can get to you." },
     ],
-    nearby: ["ancaster", "hamilton", "cambridge", "kitchener"],
+    nearby: ["ancaster", "hamilton", "caledonia", "cambridge"],
   },
 ];
 

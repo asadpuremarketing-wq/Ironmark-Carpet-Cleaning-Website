@@ -22,7 +22,7 @@ export function localBusinessSchema() {
     name: business.name,
     slogan: business.tagline,
     description:
-      "Mobile carpet, upholstery, sofa, stair, area rug and mattress cleaning for homes in Hamilton, the Greater Toronto Area, Niagara, Waterloo Region and surrounding areas.",
+      "Mobile carpet, upholstery, sofa, stair, area rug and mattress cleaning for homes in Hamilton, Halton, Peel, Niagara, Waterloo Region and surrounding areas.",
     url: absoluteUrl("/"),
     telephone: business.phoneE164,
     email: business.email,

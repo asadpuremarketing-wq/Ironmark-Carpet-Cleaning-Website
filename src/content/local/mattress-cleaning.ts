@@ -66,6 +66,32 @@ export const mattressCleaning: LocalEntries = {
       ["Can you clean a murphy bed mattress?", "Yes. It should stay down until it is fully dry. Folding it away damp is asking for an odour."],
     ],
   ],
+  binbrook: [
+    "Mattress cleaning in Binbrook for kids' beds, guest rooms and the main bedroom. Twin from $79, queen from $109. Done in your home.",
+    "In a Binbrook family home, the mattresses that need attention are usually the kids' beds. Accidents, spills and late-night snacks all end up there.",
+    [
+      ["Kids' mattresses", "Twin mattresses in kids' rooms collect sweat, drool and the occasional accident. A waterproof protector is the best defence, but many beds went without one at first. A clean freshens the surface and treats specific marks. Old, deep stains may lighten rather than vanish.", "A twin is $79 for one side or $119 for both."],
+      ["Doing several beds in one visit", "Two twins and a queen, one side each, come to $267, well over the $129 minimum. Doing all the beds at once also means stripping them only once. Leave them bare for a few hours afterwards so they dry fully before the sheets go back on."],
+    ],
+    ["Size of each mattress", "One side or both", "Any accident or spill marks"],
+    [
+      ["How long before my child can sleep on it?", "Usually by bedtime if we clean in the morning, as long as the room has airflow. A fan helps."],
+      ["Do you flip the mattress?", "Only if you choose both sides and the mattress is made to be flipped. Many newer mattresses are one-sided."],
+    ],
+  ],
+  caledonia: [
+    "Mattress cleaning in Caledonia for main bedrooms, guest rooms and kids' beds. Queen $109 one side, $169 both sides. Cleaned in your home.",
+    "Mattresses in older Caledonia homes often sit in upstairs rooms under the roof, where summer heat and humidity collect. That makes drying an important part of the job.",
+    [
+      ["Upstairs rooms in summer", "Warm, humid air under the roofline slows drying. We use low moisture on mattresses and recommend running a fan or the air conditioning afterwards. Leave the bed bare and keep the room ventilated until it feels completely dry."],
+      ["Choosing one side or both", "Most people only sleep on one side, so one side is often enough. Choose both sides if the mattress can be flipped or both sides are marked. A queen is $109 for one side and $169 for both, and a king is $129 or $199."],
+    ],
+    ["Size of each mattress", "Whether it can be flipped", "Any stains or odours"],
+    [
+      ["Can you clean a guest bed that is rarely used?", "Yes. A clean before guests arrive freshens it. Air the room first if it has been closed up."],
+      ["Will the mattress be wet?", "Damp to the touch at most. We keep moisture low because mattresses dry slowly."],
+    ],
+  ],
   burlington: [
     "Mattress cleaning in Burlington for teens, cottages and guest beds. Freshen up at season's end with low moisture. Free quotes by size, no pressure.",
     "Teenagers can sleep until noon on any surface. What they leave behind on that surface is a separate subject.",
@@ -105,45 +131,6 @@ export const mattressCleaning: LocalEntries = {
       ["Can you clean while I work from the next room?", "Yes. Expect vacuum-level noise for part of the visit. Close the door for calls, and we will let you know when we are finished."],
     ],
   ],
-  brampton: [
-    "Multi-bed mattress cleaning in Brampton for full households. Freshen five beds in one planned visit, with one free quote. Crib, twin, queen and king.",
-    "Five bedrooms, seven mattresses, one free Saturday. It can be done, provided everyone strips their own bed.",
-    [
-      ["Running it like a relay", "Post the order on the fridge. Each person strips their bed and puts the bedding in the laundry as we reach the floor. We clean the first mattress, lift it on its side to dry, and move on. By the time the last is finished, the first may be ready for an inspection.", "Keep one spare mattress or sofa free for whoever cannot wait. Small children and grandparents get first choice."],
-      ["Shared and stacked beds", "Trundles, floor mattresses and roll-ups for visiting relatives are often stored flat, under something else. They rarely get air. Take them out, stand them up and give them a day before we come. Thin foam ones may be cheaper to replace than to clean, and we will say so if that applies."],
-    ],
-    ["Full count, by size and floor", "Trundle, roll-up and floor mattresses", "Beds that must be ready first"],
-    [
-      ["How are several mattresses priced?", "Each mattress has a fixed price by size, for one side or both. A queen is $109 for one side or $169 for both. Two or more mattresses in one visit easily reach the $129 minimum booking."],
-      ["Should pillows be cleaned too?", "Most pillows can be machine washed, or should be replaced after a few years. We do not clean them as part of this service."],
-    ],
-  ],
-  toronto: [
-    "Mattress cleaning in Toronto for renters, movers and walk-ups. Bring an old bed to a new place, or freshen a used one. Free quotes by photo.",
-    "July first. Half the city seems to be on the sidewalk with a mattress. If yours has just been along Dufferin in an open truck, you may want it cleaned.",
-    [
-      ["After the move", "Road dust, rain spots and someone's boot print are typical. Let the mattress rest in the new bedroom for a day so any dampness shows itself. Vacuum the sides, where hands and straps have been, then look at the top in daylight. If it was wrapped in plastic, unwrap it immediately. Wrapped mattresses sweat.", "Booking within the first few days, before the bed frame is hemmed in by boxes, makes access far easier."],
-      ["Used mattresses and bed bugs", "Toronto has well-known bed bug problems, and a second-hand mattress is one of the ways they travel. We suggest not buying one unless you know the previous owner well. Examine the piping, labels and corners with a light. Any sign at all means no. Cleaning is not a treatment for insects, and we will not work on an infested mattress."],
-    ],
-    ["Floor, stairs and elevator access", "Was it moved recently, or bought used?", "Best parking spot for a short unload"],
-    [
-      ["Can you come on moving weekend?", "Those dates fill up and access is difficult. Midweek, a few days later, is normally easier for everyone."],
-      ["What is the fine black dust on my mattress edges?", "It might be fabric lint, mildew or a sign of bed bugs. Photograph it up close before touching it, and have a pest professional identify it if you are unsure."],
-    ],
-  ],
-  milton: [
-    "Toilet training accident? Mattress cleaning in Milton with practical first aid, realistic results and low moisture. Free quote for twins and cribs.",
-    "It is 3 a.m. There are wet sheets in the hallway and a small person in your bed. The mattress can wait five more minutes while you read this.",
-    [
-      ["What to do tonight", "Strip the bed. Press dry towels down hard, standing on them if you must, and swap until they come up nearly dry. Dab with cool water and press again. Prop the mattress up and point a fan at it. That is all. Baking soda can wait until the surface is dry, and it should be vacuumed up completely.", "Avoid hot water and steam, as heat can set the smell. Do not mix cleaners, and never add bleach."],
-      ["What we can do later", "One fresh accident usually responds well. Dozens over a year, with no protector, have most likely gone into the core. We can clean the top layers and reduce the odour, but we cannot rinse the inside of a foam mattress. If training is still under way, use two waterproof protectors with sheets in between. Peel off one layer at night and the bed is already made."],
-    ],
-    ["Number of accidents, honestly", "Foam, spring or hybrid", "What you have put on it so far"],
-    [
-      ["Should I wait until training is over?", "If there is a smell now, do not wait. If it is only faint marks, protect the mattress and have one proper clean once the nights are reliably dry."],
-      ["Does peroxide and baking soda work?", "People use it, and it can lighten stains. It can also bleach fabric and leave residue. If you have tried it, tell us when and how much."],
-    ],
-  ],
   "st-catharines": [
     "Mattress cleaning in St. Catharines for furnished rentals and long-kept beds. Turnover planning, record keeping and free quotes by size and number.",
     "A furnished room near Brock comes with a desk, a dresser and a question the new tenant will definitely ask: who slept on this?",
@@ -181,6 +168,45 @@ export const mattressCleaning: LocalEntries = {
     [
       ["Can you help make the bed afterwards?", "The mattress must dry first, so we will not be there by then. Have someone ready later in the day if you need a hand."],
       ["Do you clean feather beds and toppers?", "Usually not. They hold moisture and are better with a specialist laundry. We can do the mattress beneath."],
+    ],
+  ],
+  lincoln: [
+    "Mattress cleaning in Lincoln for family bedrooms, guest suites and farm-stay rentals. Twin $79, queen $109, king $129 one side.",
+    "Lincoln's wineries and farms bring a steady flow of visitors. If you host guests, the mattress is one of the first things they notice and one of the last things most hosts clean.",
+    [
+      ["Guest beds and rentals", "A mattress protector is the simplest way to keep a guest bed clean, washed between stays. Even with one, a mattress benefits from a clean every so often, especially if a protector was ever missed.", "We clean in the room at low moisture, so in most cases the bed can be made up again later the same day."],
+      ["Prices by size", "Mattresses are priced by size and by side. A twin is $79 for one side or $119 for both, a double $99 or $149, a queen $109 or $169 and a king $129 or $199."],
+    ],
+    ["Size of each mattress", "One side or both", "When the bed is next needed"],
+    [
+      ["Can you clean a mattress between guests on the same day?", "Usually, if there are several hours between cleaning and check-in and the room has good airflow."],
+      ["Do you clean futon mattresses?", "Tell us the type and size, and send a photo. We will tell you if it is suitable."],
+    ],
+  ],
+  welland: [
+    "Mattress cleaning in Welland for rentals, student housing and family homes. Twin $79, double $99, queen $109. Cleaned in the room.",
+    "At the end of a school year near Niagara College, rental mattresses change hands. A clean between tenants is a practical step for landlords and new tenants alike.",
+    [
+      ["Between tenants", "The best time to clean a rental mattress is when the unit is empty. Strip the bed, check for stains and look along the seams for signs of pests before booking.", "We clean the surface, treat specific marks and leave the mattress to dry. Old stains may lighten rather than disappear."],
+      ["Several mattresses at once", "A double is $99 for one side and a twin $79. Two doubles and a twin come to $277, so a whole rental can be done in one visit."],
+    ],
+    ["Size and number of mattresses", "Whether the unit will be empty", "Any visible stains"],
+    [
+      ["Should I use a mattress protector?", "Yes. A waterproof, zippered protector is the easiest way to keep a mattress clean."],
+      ["Do you treat bed bugs?", "No. Contact a licensed pest control company. Cleaning does not replace that."],
+    ],
+  ],
+  "fort-erie": [
+    "Mattress cleaning in Fort Erie for cottages, rentals and family homes. Freshen beds before the summer season. Queen $109, king $129 one side.",
+    "Cottage mattresses sit unused through the winter and then work hard all summer. A clean in spring gets them ready for the season.",
+    [
+      ["Opening the cottage", "After months closed up, a mattress can smell stale. Air the room, strip the bed and let it breathe for a day before we clean. That makes it easier to tell what needs treatment.", "We clean at low moisture so the mattress dries quickly."],
+      ["Rentals and guest beds", "For rentals, a waterproof protector on every bed saves a lot of trouble. A queen is $109 for one side or $169 for both, and a king $129 or $199. Two or more beds in one visit easily meet the $129 minimum."],
+    ],
+    ["Size and number of mattresses", "When the cottage opens", "Any stains or smells"],
+    [
+      ["How long until the bed can be used?", "Usually the same day, with good airflow."],
+      ["Can you clean a mattress that got damp over the winter?", "If there is mould, the mattress should be replaced. We will tell you if we see signs of it."],
     ],
   ],
   kitchener: [

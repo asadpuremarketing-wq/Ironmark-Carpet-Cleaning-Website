@@ -37,7 +37,7 @@ export const services: Service[] = [
     shortName: "Carpets",
     summary: "Bedrooms, living rooms, hallways and basements, cleaned room by room.",
     does: "cleans wall-to-wall carpet in bedrooms, living rooms, hallways and basements",
-    metaTitle: "Carpet Cleaning: Hamilton, GTA & Niagara | Ironmark",
+    metaTitle: "Carpet Cleaning: Hamilton, Halton & Niagara | Ironmark",
     metaDescription:
       "Professional carpet cleaning for bedrooms, living rooms, hallways and basements in Hamilton, Burlington, Stoney Creek and nearby. Request a free quote.",
     h1: "Professional Carpet Cleaning in Hamilton and Surrounding Areas",
@@ -88,7 +88,7 @@ export const services: Service[] = [
     shortName: "Upholstery",
     summary: "Dining chairs, armchairs, headboards and other suitable fabric furniture.",
     does: "cleans dining chairs, armchairs, headboards and other suitable fabric furniture",
-    metaTitle: "Upholstery Cleaning: Hamilton, GTA & Niagara | Ironmark",
+    metaTitle: "Upholstery Cleaning: Hamilton, Halton & Niagara | Ironmark",
     metaDescription:
       "Fabric furniture cleaning in Hamilton and nearby: dining chairs, armchairs, benches and headboards, with a fabric check before any cleaning begins.",
     h1: "Upholstery Cleaning for Fabric Furniture in Hamilton",
@@ -139,7 +139,7 @@ export const services: Service[] = [
     shortName: "Sofas & Sectionals",
     summary: "Sofas, couches, sectionals, loveseats, recliners, chairs and ottomans.",
     does: "cleans suitable fabric sofas, couches, sectionals, loveseats and recliners",
-    metaTitle: "Sofa & Couch Cleaning: Hamilton, GTA & Niagara | Ironmark",
+    metaTitle: "Sofa & Couch Cleaning: Hamilton, Halton & Niagara | Ironmark",
     metaDescription:
       "Couch, sofa and sectional cleaning at your home in Hamilton, Burlington, Stoney Creek and nearby. Send a photo for a free, no-obligation quote.",
     h1: "Sofa, Couch and Sectional Cleaning in Hamilton and Area",
@@ -190,7 +190,7 @@ export const services: Service[] = [
     shortName: "Stairs",
     summary: "Treads, risers, edges and landings on carpeted staircases.",
     does: "cleans the treads, risers, edges and landings of carpeted staircases",
-    metaTitle: "Carpeted Stair Cleaning: Hamilton, GTA & Niagara | Ironmark",
+    metaTitle: "Carpeted Stair Cleaning: Hamilton, Halton & Niagara | Ironmark",
     metaDescription:
       "Carpeted stair cleaning for full staircases, steps and landings in Hamilton and surrounding areas. Tell us your step count and get a free quote.",
     h1: "Carpeted Stair Cleaning, Step by Step",
@@ -241,7 +241,7 @@ export const services: Service[] = [
     shortName: "Area Rugs",
     summary: "Suitable residential rugs, checked for fibre, dye and backing first.",
     does: "cleans suitable residential area rugs after checking the fibre, dyes and backing",
-    metaTitle: "Area Rug Cleaning: Hamilton, GTA & Niagara | Ironmark",
+    metaTitle: "Area Rug Cleaning: Hamilton, Halton & Niagara | Ironmark",
     metaDescription:
       "Area rug cleaning for suitable residential rugs in Hamilton and surrounding areas. Fibre and dye are checked first. Send dimensions for a free quote.",
     h1: "Area Rug Cleaning for Suitable Residential Rugs",
@@ -292,7 +292,7 @@ export const services: Service[] = [
     shortName: "Mattresses",
     summary: "Residential mattresses from crib to king, with careful moisture control.",
     does: "cleans residential mattresses from crib to king size with careful moisture control",
-    metaTitle: "Mattress Cleaning: Hamilton, GTA & Niagara | Ironmark",
+    metaTitle: "Mattress Cleaning: Hamilton, Halton & Niagara | Ironmark",
     metaDescription:
       "In-home mattress cleaning for crib, twin, double, queen and king sizes in Hamilton and surrounding areas. Careful moisture control and free quotes.",
     h1: "Mattress Cleaning in Your Own Bedroom",
@@ -343,7 +343,7 @@ export const services: Service[] = [
     shortName: "Pet Stains & Odours",
     summary: "Targeted treatment for pet accidents on suitable carpet and upholstery.",
     does: "treats pet stains and odours in suitable carpet and upholstery",
-    metaTitle: "Pet Stain & Odour Removal: Hamilton, GTA & Niagara | Ironmark",
+    metaTitle: "Pet Stain & Odour Removal: Hamilton, Halton & Niagara | Ironmark",
     metaDescription:
       "Pet stain and odour treatment for suitable carpets and upholstery in Hamilton and surrounding areas, with an honest assessment first. Get a free quote.",
     h1: "Pet Stain and Odour Treatment for Carpets and Upholstery",

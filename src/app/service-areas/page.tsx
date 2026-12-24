@@ -8,9 +8,9 @@ import { services } from "@/content/services";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Service Areas: Hamilton, GTA, Niagara & Waterloo | Ironmark",
+  title: "Service Areas: Hamilton, Halton, Niagara & Waterloo | Ironmark",
   description:
-    "Ironmark Carpet Cleaning serves Hamilton, Stoney Creek, Burlington, the GTA, Niagara, Waterloo Region, Guelph and Brantford. Find your community here.",
+    "Ironmark Carpet Cleaning serves Hamilton, Stoney Creek, Burlington, Oakville, Mississauga, Niagara, Waterloo Region, Guelph and Brantford. Find your community here.",
   path: "/service-areas",
 });
 
@@ -21,7 +21,7 @@ export default function ServiceAreasPage() {
         compact
         breadcrumbs={<Breadcrumbs crumbs={[{ name: "Service Areas", path: "/service-areas" }]} />}
         title="Where We Clean"
-        text="We are based in Hamilton and travel to homes across the GTA, Niagara, Waterloo Region and nearby communities."
+        text="We are based in Hamilton and travel to homes across Halton, Peel, Niagara, Waterloo Region and nearby communities."
       >
         <CtaButtons />
       </Hero>

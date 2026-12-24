@@ -66,6 +66,32 @@ export const upholsteryCleaning: LocalEntries = {
       ["Where do damp chairs go in a small condo?", "On the hard floor near good airflow, spaced apart. We clean in batches so you are never short of somewhere to sit."],
     ],
   ],
+  binbrook: [
+    "Upholstery cleaning in Binbrook: dining chairs, armchairs, recliners and ottomans in newer family homes. Dining seats from $19, cleaned in your home.",
+    "Fabric dining chairs look great in a new Binbrook kitchen. After a year of family dinners, the seats tell the story of every meal.",
+    [
+      ["Dining chairs in a busy kitchen", "Food, juice and sauce land on the front edge of dining chair seats, and the kids' chairs get the most. Wiping can spread a spill into a ring. Blot instead, from the outside in, and let us know what was spilled.", "Chairs are priced by how much fabric they have: seat only is $19, seat and back $29, and a fully upholstered chair $39. Six seat-only chairs come to $114, so add another item to reach the $129 minimum."],
+      ["Recliners and the family room", "Recliners take the most daily use in a family room, especially on the headrest and arms. A recliner is $79. Check for a care tag under the seat before booking."],
+    ],
+    ["Number and type of dining chairs", "Photos of any care tags", "Recliners, armchairs or ottomans to include"],
+    [
+      ["Can you clean chairs with a removable seat pad?", "Yes. We clean the pad in place or on a protected surface, depending on the fabric."],
+      ["What if my chair is marked S for solvent only?", "Tell us before booking. Some fabrics marked S are better left to a specialist, and we will say so."],
+    ],
+  ],
+  caledonia: [
+    "Upholstery cleaning in Caledonia: armchairs, recliners, dining chairs and older fabric pieces, tested before cleaning. Armchairs $69.",
+    "Older Caledonia homes often have a well-loved armchair or a set of dining chairs that came down through the family. Fabric like that deserves a careful test before anything else.",
+    [
+      ["Testing older fabric", "Older upholstery can have dyes that run, fabric that shrinks or stuffing that discolours when it gets wet. We check the fabric, test a hidden spot and only clean if it is safe. If a piece needs a specialist instead, we will tell you.", "An armchair is $69, a recliner $79 and an ottoman $39."],
+      ["Dining chairs and kitchen tables", "Upholstered chairs in a farmhouse kitchen take muddy hands and spilled coffee. Seat-only chairs are $19 each, seat and back $29, and fully upholstered chairs $39. A set of six fully upholstered chairs is $234."],
+    ],
+    ["Age and fabric of each piece, if known", "Photos of any care tags", "Number of dining chairs and their style"],
+    [
+      ["Can you clean an antique chair?", "We will look at it first. Some older fabrics and stuffings should not get wet, and we will tell you if that is the case."],
+      ["Do you clean leather?", "No. Leather is not part of this service."],
+    ],
+  ],
   burlington: [
     "Accent chair and upholstery cleaning in Burlington, with colour matching between pieces and advice on reupholstering. Request a free quote.",
     "An accent chair is bought for its colour. After a few years by a window, the question is what colour that was.",
@@ -105,45 +131,6 @@ export const upholsteryCleaning: LocalEntries = {
       ["Should the mattress be done at the same time?", "It makes sense, since the bed is already stripped. Select both services and we will quote them together."],
     ],
   ],
-  brampton: [
-    "Get guest seating ready in Brampton: armchairs, ottomans, benches and dining chairs cleaned before a celebration. Send a list for a free quote.",
-    "When forty relatives are coming, every chair in the house is a guest chair, including the ones from the basement.",
-    [
-      ["Two weeks out, make a seating plan", "List the pieces you will use and look at each in strong light. Group them as good, needs cleaning, or needs a cover. Book cleaning for the middle group about a week before the event. You get time to dry, air out and put things back, with a few days to spare.", "Decorative ottomans and settees with metallic thread or embroidery need a closer look. Metallic yarn can tarnish, and embroidery floss may bleed, so send close-up photos."],
-      ["After the last guest leaves", "Check seats that same night. Blot anything wet with a plain white cloth. Curries, chutneys and coloured drinks are strong dyes, so quick blotting helps more than anything you can apply later. Do not use bleach wipes. They can turn one stain into a permanent pale patch."],
-    ],
-    ["Event date and number of seats", "Embroidered, metallic or beaded fabric", "Pieces brought up from storage"],
-    [
-      ["Can you clean chairs stored in a cold cellar?", "Once they are dry and free of mould, yes. Bring them upstairs a few days ahead so the fabric and filling reach room temperature."],
-      ["Do you clean rented event chairs?", "Rental companies look after their own. We clean furniture that belongs to your home."],
-    ],
-  ],
-  toronto: [
-    "Office chair, reading chair and upholstery cleaning for Toronto apartments and home offices. One visit, several pieces, one clear free quote.",
-    "Your office chair has probably had more hours on it than your mattress this year. Nobody ever strips and washes the office chair.",
-    [
-      ["Home office chairs, cleaned properly", "Fabric task chairs collect oil on the armrests and headrest and dust under the seat. Mesh backs are different: they hold lint in the weave and need brushing from behind. We keep moisture away from the gas lift, tilt controls and any electronics on powered chairs.", "Check whether the seat pad unclips. Many do, with two levers beneath, and it makes a better job of the edges."],
-      ["Curb finds and small-space swaps", "City sidewalks offer some very tempting chairs. Be careful with upholstered ones, since bed bugs travel in seams and frames. If you cannot confirm where it came from, leave it behind. A wooden chair with a removable pad is a safer bet, as the pad can be replaced for little cost."],
-    ],
-    ["Fabric, mesh or a mix", "Number of work chairs and other pieces", "Building entry and loading details"],
-    [
-      ["Can you clean office chairs in a commercial space?", "We currently focus on homes. A home office in your house or apartment is fine."],
-      ["Will a cleaned chair be ready for Monday morning?", "If it is done early enough over the weekend in a room with moving air, it has a good chance. Thick foam seats take longest."],
-    ],
-  ],
-  milton: [
-    "Nursery glider, kids' chair and dining upholstery cleaning in Milton. Straight answers on milk, food and wipes residue. Free photo quotes.",
-    "The nursery glider has seen more three a.m. milk than any other seat in the house. It smells like it, too.",
-    [
-      ["Milk, formula and spit-up", "These are protein and fat, and they sour inside the padding. A quick wipe cleans the cover and leaves the cause. Pre-treatment needs to reach the soiled layer without flooding the foam, which is a balancing act. Old spots may still have a trace of odour after the first treatment.", "Pull the seat cushion out if it lifts, and look at the base fabric. Spills run backwards along the seat more often than you would expect."],
-      ["Wipes are not upholstery cleaner", "Baby wipes are handy and leave behind lotion that attracts dust. If the arms of a glider or a dining chair look grey after a year of wiping, that is often why. Use a cloth and plain water for daily marks. Passing the chair on to a sibling or a friend is a natural time for a thorough clean."],
-    ],
-    ["Glider, rocker or dining chairs", "Feeding spills and roughly how old they are", "Products used on the fabric"],
-    [
-      ["Is it safe to nurse in the chair after cleaning?", "Wait until it is thoroughly dry. If you are sensitive to scent or certain ingredients, tell us before the visit so we can talk through the products."],
-      ["Can you clean a fabric high chair insert?", "Most inserts are designed to be machine washed, so check the tag. It is normally the easier option."],
-    ],
-  ],
   "st-catharines": [
     "Upholstery cleaning in St. Catharines for downsizing and family moves. Decide what to keep, clean and pass on. Free itemized quotes by the piece.",
     "Moving from a three-bedroom house to an apartment means choosing chairs. Cleaning the chosen few is much easier than cleaning them all.",
@@ -181,6 +168,45 @@ export const upholsteryCleaning: LocalEntries = {
     [
       ["Can you clean a piece with a little mildew?", "If spotting is slight and the filling is dry, we can look at it. Widespread mildew usually means new cushions and fabric."],
       ["Do you take furniture away for cleaning?", "No, we work in your home. If something needs a workshop or conservator, we will say so."],
+    ],
+  ],
+  lincoln: [
+    "Upholstery cleaning in Lincoln for heirloom chairs, dining sets and recliners in village and farm homes. Fabric tested first. Armchairs $69.",
+    "In older Jordan and Vineland homes, the upholstered chairs often have a history. Some have been in the family for generations.",
+    [
+      ["Heirloom fabric", "Older upholstery can be fragile. Dyes may bleed, fibres may be weak and some stuffing does not cope with water. We test a hidden spot first and tell you whether cleaning is safe. If a piece needs a specialist or reupholstering, we will say so."],
+      ["Prices for common pieces", "An armchair is $69, a recliner $79, a chaise lounge $89 and an ottoman $39. Dining chairs are priced by fabric: $19 for the seat only, $29 for seat and back and $39 for a fully upholstered chair."],
+    ],
+    ["Age and fabric of each piece, if known", "Photos of the fabric and any tags", "Number of dining chairs"],
+    [
+      ["Can you make an old chair look new?", "Cleaning can freshen and brighten fabric, but it cannot repair worn or faded fibres. We will tell you what to expect before we start."],
+      ["What do the codes on furniture tags mean?", "W means water-based cleaning is fine, S means solvent only, W/S means either, and X means vacuum only. We check the code before cleaning."],
+    ],
+  ],
+  welland: [
+    "Upholstery cleaning in Welland for recliners, armchairs and dining chairs in bungalows and rentals. Recliners $79, dining seats from $19.",
+    "In a Welland bungalow, the recliner by the window is often the most-used seat in the house. It shows it on the headrest and the arms.",
+    [
+      ["Recliners take daily wear", "Recliners collect body oil on the headrest and arms, and crumbs in the gaps around the footrest. Close the footrest and vacuum the gaps before we arrive.", "A recliner is $79. Power recliners can be cleaned too. We keep moisture well away from the motor and wiring."],
+      ["Dining chairs", "Dining chairs are priced by fabric: $19 for a seat only, $29 for seat and back and $39 for a fully upholstered chair. Four seat-and-back chairs come to $116, so add another item to meet the $129 minimum."],
+    ],
+    ["Number and type of chairs", "Photos of care tags", "Power or manual recliners"],
+    [
+      ["Can you clean a lift chair?", "Usually, in the same way as a power recliner. Tell us the model if you know it."],
+      ["What if my chair has no tag?", "We test a hidden spot first and tell you if it is safe to clean."],
+    ],
+  ],
+  "fort-erie": [
+    "Upholstery cleaning in Fort Erie for cottage armchairs, dining chairs and older fabric pieces. Armchairs $69, dining chairs from $19.",
+    "Cottage furniture often comes from somewhere else: a family home, an auction or a second-hand store. A clean is a good first step before deciding whether it stays.",
+    [
+      ["Older and second-hand pieces", "Older fabric can be fragile, and you may not know what it has been through. We check the fabric, look for a care tag and test a hidden spot before cleaning. If a piece needs a specialist, we will tell you."],
+      ["Prices for common pieces", "An armchair is $69, a recliner $79 and an ottoman $39. Dining chairs range from $19 for a seat only to $39 for a fully upholstered chair."],
+    ],
+    ["Photos of each piece", "Any care tags", "Any musty smell from storage"],
+    [
+      ["Can you remove a musty smell from a chair?", "Cleaning often helps, especially with good airflow afterwards. If the smell is in the stuffing, it may only improve."],
+      ["Do you clean wicker chair cushions?", "Yes, if the cushion fabric is suitable. Send a photo first."],
     ],
   ],
   kitchener: [

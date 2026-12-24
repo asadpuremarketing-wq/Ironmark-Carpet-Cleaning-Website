@@ -66,6 +66,32 @@ export const stairCleaning: LocalEntries = {
       ["How often should entry stairs be cleaned?", "Because they take shoes, usually more often than the rest of the carpet. Look at the first four steps. When they stay dull after vacuuming, it is time."],
     ],
   ],
+  binbrook: [
+    "Carpeted stair cleaning in Binbrook for newer two-storey homes. Staircases up to 14 steps $79, landings $20. Flattened builder carpet cleaned step by step.",
+    "In most Binbrook two-storey homes, one staircase carries every trip between the kitchen and the bedrooms. It is usually the first carpet in the house to look tired.",
+    [
+      ["The front edge of every step", "Each step is hit hardest at the nose, the rounded front edge, where feet pivot and land. Builder carpet on stairs is often a light colour, so the nose turns grey long before the rest of the tread. We clean each step by hand, with extra attention to the nose and the seam at the back."],
+      ["Counting your steps", "Count the treads from the bottom to the top, including the last step onto the upper floor. Up to 14 steps is one staircase at $79, and each step after that is $6. A flat landing where the stairs turn is $20. A quick count before you book avoids surprises."],
+    ],
+    ["Total number of steps", "Any landings or turns", "Whether the stair carpet matches the upper hall"],
+    [
+      ["Can you match the stairs and the upper hall?", "Yes. If the hall is the same carpet, cleaning both together avoids a clean staircase next to a dull hall. A hallway up to 20 ft. is $39."],
+      ["Do you clean a basement staircase too?", "Yes. A carpeted basement staircase is priced the same way, by steps and landings."],
+    ],
+  ],
+  caledonia: [
+    "Stair carpet cleaning in Caledonia, from steep stairs in older homes to open staircases in new builds. $79 per staircase up to 14 steps.",
+    "Older Caledonia houses tend to have steep, narrow stairs with a tight turn at the top. Newer homes have wider, open staircases. Both wear in the same place.",
+    [
+      ["Narrow stairs, close walls", "On a narrow staircase, feet land in the same strip of each step. The centre of the tread wears into a path, and the nose of each step turns grey. We clean each step by hand with tools sized for small treads, so the edges along the wall are reached too."],
+      ["Winding steps and landings", "Where a staircase turns with wedge-shaped steps, count each wedge as a step. A flat landing is $20. Up to 14 steps is one staircase at $79, then $6 for each extra step."],
+    ],
+    ["Number of steps, counting wedge steps", "Any landing at the turn", "Whether a runner or wall-to-wall carpet is fitted"],
+    [
+      ["Can you clean a stair runner over wood?", "Yes, if it is a suitable synthetic or sound wool runner. We protect the exposed wood at the edges."],
+      ["Do you clean the basement stairs?", "Yes. They are priced the same way, by steps and landings."],
+    ],
+  ],
   burlington: [
     "Stair carpet cleaning in Burlington that freshens the first thing visitors see. Ideal before a listing, a party or new flooring. Free quotes.",
     "Open the front door of many Burlington two-storeys and the staircase is straight ahead. It sets the tone before anyone has taken off their shoes.",
@@ -105,45 +131,6 @@ export const stairCleaning: LocalEntries = {
       ["Do you clean carpeted steps in a condo loft?", "Yes. Two-storey suites and lofts usually have one short flight, which pairs well with a bedroom or sofa."],
     ],
   ],
-  brampton: [
-    "Stair cleaning in Brampton for high-traffic family homes. Practical tips on daily wear, hand marks and scheduling, plus a free quote by the step.",
-    "Eight people, two trips a day each, is over a hundred journeys a week on the same fourteen steps. No other carpet in the house comes close.",
-    [
-      ["Wear you can slow down", "Traffic concentrates on the front third of each tread. You cannot change that, but you can remove the grit that does the cutting. Vacuum the nose and the back crease twice a week with a hand attachment. It takes about five minutes a flight, and it does more for the carpet than an extra yearly clean.", "Keep to one side going up and the other going down, if you can persuade the children. It sounds silly and it works."],
-      ["Busy stairs need a quiet slot", "A weekday morning between the school run and lunch is usually the calmest time in a full house. If you are expecting relatives for a celebration, do the stairs a few days ahead rather than the day before. Guests carry luggage and wear socks, and neither mixes with damp steps."],
-    ],
-    ["Number of people using the stairs daily", "Total steps, including the basement", "The quietest few hours in your week"],
-    [
-      ["Why are my stairs dirty again so fast?", "Heavy traffic is usually the reason. Sticky residue from spot cleaners is the other common one. Mention any product you use so we can rinse it out properly."],
-      ["Can you treat dark hand marks on carpeted risers?", "Small children climb with their hands, so these are common. They are mostly skin oil and food, and they often respond well to pre-treatment."],
-    ],
-  ],
-  toronto: [
-    "Toronto stair carpet cleaning for tight Victorian semis, walk-ups and lofts. Compact hand tools, careful access planning and a free per-step quote.",
-    "In a narrow Toronto semi, the stairs rise almost as soon as you step inside, with a party wall on one side and coats on the other.",
-    [
-      ["Working in a one-metre hallway", "There is rarely space to set equipment down at the foot of the stairs. We plan for a short setup on the porch or in the front room, with a hose to the flight. Clear the coat hooks, shoe rack and bicycle before we arrive, and the job goes twice as smoothly.", "Sound travels through party walls. If your neighbour works nights or has a baby, let them know there will be equipment running for a while."],
-      ["Third-floor flights", "Converted top floors in the Annex or Leslieville often have a second, steeper staircase with shallow treads. Those get hot in summer, which actually helps them dry. The risk is footing. We would rather you stayed off a steep damp flight entirely than tried it carefully."],
-    ],
-    ["Space at the bottom of the stairs, with a photo", "Floors involved, including any third-floor flight", "Parking or loading options on your street"],
-    [
-      ["Can you clean shared stairs in a converted house?", "We need the owner's permission, or that of whoever manages the common areas. Once we have it, we can quote the shared flight and the private one separately."],
-      ["Is a single staircase enough for a Toronto visit?", "It may be easier to schedule if you add something, such as a rug or sofa. Send the request either way and we will tell you what is possible."],
-    ],
-  ],
-  milton: [
-    "Stair cleaning for newer Milton homes where builder carpet has flattened at the step edge. Learn what cleaning can and cannot fix. Free quotes.",
-    "Step edges go shiny and flat within a few years in many newer homes. Part of that is soil, and part is fibre that has given up. The difference decides whether cleaning is worthwhile.",
-    [
-      ["The brush test for a flat step nose", "Take an old toothbrush and lift the pile on one step edge. If it stands up, even briefly, soil and oils are holding it down and cleaning should help. If it lies straight back down with a glossy look, the fibre has crushed. It will be cleaner afterwards, not thicker.", "Do this on the third or fourth step from the bottom, where most people are walking at full stride."],
-      ["Small children, small spills", "Milk, crackers and sunscreen are common in young households, and stairs are where cups get dropped. Milk is the one to act on quickly, because it sours. Blot it, rinse lightly with cool water and blot again. If a smell has already set in, tell us which step."],
-    ],
-    ["Steps with flattened or shiny edges", "Baby gates to take down beforehand", "Spills that have left a smell"],
-    [
-      ["Can crushed stair carpet be restored?", "Only partly. Cleaning and grooming can lift pile that is matted by soil. Fibres that are bent or abraded will stay that way."],
-      ["Do baby gates need to come off?", "Pressure-fitted ones, yes please. If a gate is screwed to the wall, leave it and we will work around it."],
-    ],
-  ],
   "st-catharines": [
     "Stair cleaning in St. Catharines for side-splits, bungalows and older residents who need safe, well-planned drying times. Free quotes by step count.",
     "Six steps up, six steps down. In a side-split, short flights are easy to ignore until someone slips or a visitor remarks on them.",
@@ -181,6 +168,45 @@ export const stairCleaning: LocalEntries = {
     [
       ["Is a dusty staircase worth professional cleaning?", "Try a thorough vacuum first, including the back edge of every step. If it still looks dull after that, cleaning will likely help. If not, you have saved yourself a visit."],
       ["Can you work around antique wood trim?", "Yes, with low moisture and protection. Point out anything fragile, loose or recently restored before we begin."],
+    ],
+  ],
+  lincoln: [
+    "Stair carpet cleaning in Lincoln: townhome stairs in Beamsville and steep farmhouse stairs in Vineland and Jordan. $79 per staircase up to 14 steps.",
+    "Harvest season leaves its mark on the stairs. Mud from the vineyard rows and dust from the farm lanes are carried upstairs one step at a time.",
+    [
+      ["Mud that dries in the pile", "Clay and mud dry hard in carpet, and rubbing a wet mark pushes it deeper. Let it dry completely, break it up gently and vacuum slowly in two directions. What is left is usually a faint stain that cleaning can lighten.", "We start each step with dry soil removal, then clean by hand, with extra attention to the nose of each step."],
+      ["Steep farmhouse stairs", "Older farmhouses often have steep, narrow stairs with small treads. They are fiddly but quick to clean by hand. Up to 14 steps is $79, each extra step is $6 and a landing is $20."],
+    ],
+    ["Number of steps", "Any landings", "Mud or soil marks to point out"],
+    [
+      ["Should I vacuum the stairs before you come?", "A quick vacuum helps, especially after the harvest. If you can only do one thing, clear the steps of anything stored on them."],
+      ["Can you clean stairs with a wood edge on each step?", "Yes. We clean the carpeted part and protect the exposed wood."],
+    ],
+  ],
+  welland: [
+    "Stair carpet cleaning in Welland for split-levels, bungalow basements and two-storey homes. $79 per staircase up to 14 steps, landings $20.",
+    "In many Welland homes, the busiest stairs lead down, not up. The basement staircase carries laundry, kids and everything going into storage.",
+    [
+      ["Basement stairs", "Basement stairs are often forgotten when the rest of the house is cleaned. They take laundry baskets, shoes and dust from the furnace room, and the nose of each step usually shows it first.", "We clean each step by hand, with attention to the nose and the back corners."],
+      ["Split-level homes", "Split-level homes have several short flights instead of one long one. Count the steps on each flight and tell us how many flights there are, so we can price it accurately from our staircase, step and landing prices."],
+    ],
+    ["Steps on each flight", "Number of flights", "Any landings"],
+    [
+      ["Do you clean stairs with open risers?", "Yes, if the treads are carpeted. Tell us when you book so we can plan for them."],
+      ["How long do stairs take to dry?", "Usually a few hours. Keep traffic light, and wear socks rather than shoes if you need to use them."],
+    ],
+  ],
+  "fort-erie": [
+    "Stair carpet cleaning in Fort Erie homes and cottages. Sand and salt removed from each step. $79 per staircase up to 14 steps, $6 per extra step.",
+    "In winter, Fort Erie stairs take road salt. In summer, they take beach sand. Either way, the bottom steps carry most of it.",
+    [
+      ["Salt and sand on the lower steps", "Salt leaves white marks and draws moisture into carpet, and sand grinds at the fibres. Both build up on the first few steps from the door. A crevice tool along the back of each tread, where it meets the riser, removes more than a regular vacuum head.", "We remove dry soil first, then clean each step by hand."],
+      ["How stairs are priced", "A staircase with up to 14 steps is $79, each extra step is $6 and a landing is $20. If your stairs rise straight from the front door, mention it. Those steps usually need the most work."],
+    ],
+    ["Number of steps", "Any landing", "Salt or sand marks on the lower steps"],
+    [
+      ["Can you remove white salt marks?", "Usually. Salt dissolves in water, so it often lifts well with cleaning."],
+      ["How can I keep sand off the stairs?", "A mat at the door, a shoe rack and rinsing feet after the beach make a big difference."],
     ],
   ],
   kitchener: [

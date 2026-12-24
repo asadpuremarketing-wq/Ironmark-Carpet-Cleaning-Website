@@ -66,6 +66,32 @@ export const sofaCleaning: LocalEntries = {
       ["Will my condo need to approve the visit?", "Most do not for furniture cleaning, but some require contractor details or a booked time. A quick email to management avoids a problem in the lobby."],
     ],
   ],
+  binbrook: [
+    "Sofa and sectional cleaning in Binbrook family homes: open-plan family rooms, kids and pets. Fabric sectionals from $229, cleaned at your home.",
+    "In an open-plan Binbrook main floor, the sectional sits between the kitchen and the TV. It sees snacks, homework, naps and the dog, often on the same evening.",
+    [
+      ["Where sectionals collect soil", "The seat in front of the TV and the corner piece carry most of the body oil and crumbs. The back cushions take hair oil. Light fabric shows these differences quickly, so a sectional can look patchy even when only a few seats are dirty.", "We clean the whole piece so the colour stays even, with extra pre-treatment on the seats that need it. Basic spot cleaning is included."],
+      ["Picking the right size", "An L-shaped sectional with up to five seats is $229. A large L with six or seven seats is $279, and a U-shape with up to eight seats is $349. Count each seat cushion, including the corner and any chaise, and send a photo if you are unsure."],
+    ],
+    ["Shape and number of seats", "Fabric type or care code, if you can find it", "Pet hair or food stains on particular seats"],
+    [
+      ["Can you remove dog hair before cleaning?", "Light hair is part of the normal preparation. If the sofa is heavily covered, excessive pet hair removal is $29 per item."],
+      ["Is microfibre safe to clean?", "Most microfibre cleans well. We check the care code first, since a few are marked for solvent cleaning only."],
+    ],
+  ],
+  caledonia: [
+    "Couch and sofa cleaning in Caledonia homes: farmhouse family rooms, pet hair and everyday spills. Sofas from $139, cleaned in your living room.",
+    "In country homes around Caledonia, the couch is where everyone lands after outdoor work. It takes field dust, pet hair and a lot of tired people.",
+    [
+      ["Dust that works into fabric", "Fine dust from gravel roads and fields settles into the weave of a sofa, especially on the arms and the seat fronts. Over time it dulls the colour and feels gritty. Vacuuming with an upholstery tool once a week helps, because dust left in place rubs at the fibres.", "A cleaning lifts what the vacuum leaves behind. A three-seater is $139 and a loveseat is $109."],
+      ["Farm dogs and the living room", "If the dog is allowed on the couch, its favourite seat will carry the most oil and hair. Excessive pet hair removal is $29 per item, and odour treatment is $35. A washable cover on that seat makes life easier between cleans."],
+    ],
+    ["Sofa size and number of seats", "Pet hair or odour concerns", "Fabric type or care code"],
+    [
+      ["Can you clean a sofa bed?", "Yes, the upholstered parts. If it has a pull-out mattress, tell us and we can look at that too."],
+      ["How long will the sofa take to dry?", "Usually several hours, depending on the fabric and the weather. Airflow speeds it up."],
+    ],
+  ],
   burlington: [
     "Couch cleaning in Burlington for home sellers, hosts and busy families. Get the living room photo-ready with a simple plan and a free quote.",
     "Stagers bring in new cushions. They rarely bring in a new sofa. If yours is staying for the listing photos, it needs to carry the room.",
@@ -105,45 +131,6 @@ export const sofaCleaning: LocalEntries = {
       ["Do you need hot water from my suite?", "We may need access to a tap and a drain. Tell us if your building has a planned water shutoff on the day."],
     ],
   ],
-  brampton: [
-    "Sofa set cleaning in Brampton: three-seater, loveseat and chair done together. Help with cooking oils, body oils and guest-ready timing. Free quotes.",
-    "Three-piece sets age unevenly. The loveseat stays smart while the three-seater does all the work, and soon they no longer match.",
-    [
-      ["Bringing a set back together", "We look at the whole set first and start with the most worn piece. That shows how far the fabric can come, and we aim the others at the same level. If the three-seater has real wear, cleaning the loveseat too brightly would only widen the gap.", "Take off plastic covers a few days beforehand. Fabric under plastic can hold trapped moisture and dust, and it benefits from airing before it is cleaned."],
-      ["Kitchens that open onto the living room", "Frying and tempering spices put fine oil in the air, and it lands on the nearest soft surface. You will notice it as a slightly tacky film on the backs and tops that face the kitchen. Use the range hood on high for ten minutes after cooking. For the sofa, an oil-focused pre-treatment makes more difference than extra water."],
-    ],
-    ["Pieces in the set and seats on each", "Distance between the kitchen and the sofa", "Any upcoming family event"],
-    [
-      ["Should the whole set be done at once?", "We recommend it when the pieces match, because colour and texture shift slightly with cleaning. Doing one now and one next year can leave a visible difference."],
-      ["Can you clean velvet-look sofas?", "Polyester velvet often cleans well if the pile is brushed while it dries. Viscose or silk velvet may not be suitable. The fabric label tells us which it is."],
-    ],
-  ],
-  toronto: [
-    "Couch cleaning in Toronto apartments, condos and semis. For sofas that double as desk, dining table and guest bed. Share access details for a quote.",
-    "Work calls, dinner, a nap and a guest, all on the same three cushions, all in one day. City sofas live several lives.",
-    [
-      ["The laptop corner", "Remote work leaves its own pattern: coffee at the right arm, warm patches where the same person sits for hours, pen marks on the seat edge. Ballpoint is among the hardest. Do not reach for hairspray, as the old trick mostly spreads it. Cover the mark, note the pen type and send a photo.", "Rotating seat cushions every month helps more than any spray. Put a reminder in the same calendar you use for meetings."],
-      ["Buying used in the city", "Marketplace sofas are good value and a small gamble. Ask about pets, smoking and why it is being sold. Inspect seams and the dust cover underneath for signs of bed bugs before it enters your home. We cannot treat pests. Once you are sure it is clear, a clean before first use is money well spent."],
-    ],
-    ["Floor, elevator and unloading spot", "Ink, coffee or food marks", "Whether the sofa was bought used"],
-    [
-      ["Do I have to be home for the whole visit?", "Someone should be there at the start to confirm the fabric and scope, and at the end for drying advice. Working in the next room is fine."],
-      ["Can you clean a futon?", "The cover, if it is suitable. Thick cotton futon mattresses hold water and are slow to dry, so we may recommend surface treatment only."],
-    ],
-  ],
-  milton: [
-    "Family couch cleaning in Milton for juice, crumbs, crayon and more. Tips for parents and a no-fuss free quote from a photo of your sofa or sectional.",
-    "Lift one cushion. If you find raisins, a puzzle piece and something that used to be cheese, you are in good company.",
-    [
-      ["A parent's guide to what is fixable", "Juice: usually improves, especially if blotted fast. Yogurt and milk: the mark goes, but the smell needs attention. Washable marker: often good news. Permanent marker: usually not. Slime: scrape it, let it harden, and do not add vinegar to fabric you have not tested. Crayon: needs heat and care, so leave it for us.", "Write down what it was while you remember. 'Something orange, in March' is harder to treat than 'mango juice, last Tuesday'."],
-      ["Microfibre in new family homes", "It is a popular choice because it resists snags and cleans up well. It can also dry with a stiff, streaky look, which is not damage. Brush it with a soft nylon brush once dry and the nap comes back. Check the tag, since a few microfibres are solvent only."],
-    ],
-    ["What was spilled, and roughly when", "Fabric: microfibre, weave or velvet-look", "Cushion covers that have already been washed"],
-    [
-      ["Is the sofa safe for my toddler afterwards?", "Keep children off until it is fully dry. If anyone has allergies or sensitivities, tell us beforehand and ask which products we plan to use."],
-      ["Should I wait until the kids are older?", "Not if food and milk are involved, as those get harder to shift. A clean now and another in a couple of years is kinder to the fabric than one rescue attempt later."],
-    ],
-  ],
   "st-catharines": [
     "Sofa cleaning in St. Catharines, from student common rooms to long-loved living rooms. Find out if yours is worth cleaning. Free photo quotes.",
     "Some couches deserve a deep clean. Some deserve a polite farewell. We can normally tell from three photos.",
@@ -181,6 +168,45 @@ export const sofaCleaning: LocalEntries = {
     [
       ["Can a floral print fade when cleaned?", "Stable dyes should not, which is why we test several colours first. Areas already faded by sun will still look lighter afterwards."],
       ["Do you clean silk sofas?", "We generally do not recommend wet cleaning silk. Send details and we will tell you plainly if it should go to a specialist."],
+    ],
+  ],
+  lincoln: [
+    "Sofa and sectional cleaning in Lincoln homes and rentals, from Beamsville family rooms to wine-country guest suites. Sofas from $139.",
+    "In wine country, a guest suite sofa sees a lot of visitors and a fair amount of red wine. A family room sectional sees everything else.",
+    [
+      ["Red wine on fabric", "Blot red wine straight away with a clean white cloth and a little cold water. Do not rub, and avoid hot water, which can set the stain. The faster it is treated, the more likely it is to lift. Older wine stains may lighten rather than disappear.", "Heavy stain treatment is $29 per affected area, on top of the sofa price."],
+      ["Guest suites and turnover", "If you host guests, we clean the sofa or sofa bed in the suite while you turn it over. A three-seater sofa is $139 and a loveseat is $109. Leave several hours for drying before the next guest arrives."],
+    ],
+    ["Sofa size and number of seats", "Any wine or food stains", "Next check-in time, if it is a rental"],
+    [
+      ["Can you guarantee a wine stain will come out?", "No. Complete stain removal cannot be guaranteed. It depends on the fabric, the wine and how long it has been there."],
+      ["Will the sofa be ready for my next guest?", "Usually, if there are several hours between cleaning and check-in and the room has good airflow."],
+    ],
+  ],
+  welland: [
+    "Couch and sofa cleaning in Welland homes and rentals: everyday spills, pet hair and second-hand finds. Loveseats $109, sofas from $139.",
+    "Plenty of Welland couches arrive second-hand, from a relative, a student moving out or an online listing. A clean is a good way to make one feel like yours.",
+    [
+      ["Second-hand sofas", "Before bringing a used sofa home, look underneath and along the seams for signs of pests, and check the cushion tags for the care code. Ask the seller about pets and smoking, since both leave smells in foam.", "We clean the fabric and treat specific marks. Smoke and pet odours in foam may improve without disappearing completely."],
+      ["Student and rental couches", "Rental furniture sees heavy use and quick turnovers. A three-seater is $139, a loveseat $109 and an armchair $69. A sofa and loveseat together come to $248."],
+    ],
+    ["Sofa size and fabric", "Any smoke or pet odour", "Whether it is a rental or your own"],
+    [
+      ["Can cleaning remove cigarette smoke from a couch?", "It can help, but smoke can sit deep in the foam. Odour treatment is $35 per item."],
+      ["Do you treat bed bugs?", "No. That needs a licensed pest control company, and cleaning is not a substitute."],
+    ],
+  ],
+  "fort-erie": [
+    "Couch and sofa cleaning in Fort Erie beach homes, cottages and family rooms. Sand, sunscreen and spills treated. Sofas from $139.",
+    "After a day at the beach, the couch is where everyone sits down. It collects sand, sunscreen and damp swimsuits all summer long.",
+    [
+      ["Sunscreen and body oil", "Sunscreen and body oil darken fabric on the arms and headrests, and can leave faint yellow marks on light fabric. Fresh marks usually respond well to cleaning. Older ones may lighten rather than lift completely.", "A towel over the couch after the beach is the simplest protection."],
+      ["Sizes and prices", "A three-seater sofa is $139, a four-seater $169 and a five-seater $199. L-shaped sectionals start at $229. Count the seat cushions to choose the right size."],
+    ],
+    ["Sofa size and number of seats", "Sunscreen or oil marks", "Fabric type or care code"],
+    [
+      ["Can sand damage my couch?", "Over time it can wear the fabric. Vacuum the seams and under the cushions regularly."],
+      ["Can you clean outdoor cushions?", "Send a photo and the size. Some are suitable, and some are better washed by hand."],
     ],
   ],
   kitchener: [

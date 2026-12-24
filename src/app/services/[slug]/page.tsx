@@ -55,7 +55,7 @@ export default async function ServicePage({ params }: Props) {
           <div>
             <div className="mb-10">
               <InShort>
-                {business.name} {s.does}. We are based in {business.city}, Ontario, and come to homes across the Greater Toronto Area, Niagara and Waterloo Region.
+                {business.name} {s.does}. We are based in {business.city}, Ontario, and come to homes across Halton, Peel, Niagara and Waterloo Region.
               </InShort>
             </div>
             <h2 className="h2 text-navy-900">What the Service Covers</h2>

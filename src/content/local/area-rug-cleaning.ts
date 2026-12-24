@@ -66,6 +66,32 @@ export const areaRugCleaning: LocalEntries = {
       ["Can you take my rug away?", "Our service is in-home. If your rug is better suited to a plant with drying facilities, we will recommend that route instead."],
     ],
   ],
+  binbrook: [
+    "Area rug cleaning in Binbrook for synthetic rugs over hardwood and laminate. Rugs up to 5 × 8 ft. $69, up to 8 × 10 ft. $109. Cleaned on-site.",
+    "Newer Binbrook homes often have hard flooring on the main level, with a large rug anchoring the living room. That rug quietly collects everything the hard floor sheds.",
+    [
+      ["What lives under the coffee table", "Grit, crumbs and pet hair work down into a rug on a hard floor, because there is nothing below to absorb them. Vacuuming lifts some of it, and the rest settles at the base. A flat, gritty pile and a grey border along walkways are the usual signs.", "We clean suitable synthetic rugs on-site and protect the floor underneath while the rug dries."],
+      ["Measure before you book", "Measure the length and width at the widest points, not counting fringe. A rug up to 5 × 8 ft. is $69, up to 6 × 9 ft. $89 and up to 8 × 10 ft. $109. Wool, silk and delicate rugs need an assessment first, so mention the fibre if you know it."],
+    ],
+    ["Length and width of each rug", "Fibre, from the label if there is one", "What floor the rug sits on"],
+    [
+      ["Will cleaning a rug damage my laminate?", "We protect the floor and keep the rug off it until the rug is dry enough. Laminate does not like standing water, so we take extra care at the edges."],
+      ["Can you clean a washable rug?", "Usually it is easier to wash it yourself, following the label. Large or heavy ones can still be cleaned on-site."],
+    ],
+  ],
+  caledonia: [
+    "Area rug cleaning in Caledonia for synthetic rugs over hardwood, vinyl and tile. Runners $39, rugs up to 8 × 10 ft. $109. Cleaned on-site.",
+    "Older Caledonia homes often have hardwood or vinyl floors with a rug in most rooms. Those rugs take the boots from the back door and the grit from the driveway.",
+    [
+      ["The back-door runner", "In a house near the Grand River or on a rural lot, the back door is the real front door. Work boots, barn or garden soil and wet dog paws all cross the same runner. Clay soil dries hard and grey in the pile, and a runner that never dries out underneath starts to smell. Lift it after a wet day so both the rug and the floor can breathe.", "Knock dried clay loose outside before vacuuming. Rubbing it while it is wet only pushes it deeper."],
+      ["Older homes, mixed floors", "Many older Caledonia houses have a patchwork of floors: original hardwood in one room, sheet vinyl in the kitchen and a newer floor added during a renovation. A rug that moves from room to room meets all of them. Tell us which floor yours sits on now, so we can plan where it dries and how to protect the surface."],
+    ],
+    ["Width and length of each rug", "Clay, mud or a musty smell", "Which floor it sits on"],
+    [
+      ["My rug smells musty. Can cleaning fix that?", "It often helps, if the smell is in the rug itself. If the rug stayed wet for a long time, the backing may be damaged, and we will tell you."],
+      ["Do you take rugs away to clean them?", "No. We clean suitable rugs on-site. Rugs that need washing at a facility are better sent to a specialist."],
+    ],
+  ],
   burlington: [
     "Area rug cleaning in Burlington for sun-faded, flattened and dusty rugs. See what a rotation can do and what cleaning cannot. Free quotes online.",
     "Roll back the corner under the side table. If the colours there are a shade deeper, you have just met your rug as it was on day one.",
@@ -103,45 +129,6 @@ export const areaRugCleaning: LocalEntries = {
     [
       ["Can a matted shag rug be fluffed up again?", "Soil matting often improves with cleaning and combing. Polyester that has melted or crushed under heavy furniture may not recover."],
       ["Are washable rugs really washable?", "Usually, within the maker's limits. Check your machine's capacity, dry it fully and keep the non-slip pad separate. You may not need us for those."],
-    ],
-  ],
-  brampton: [
-    "Area rug cleaning in Brampton for large living room rugs, hallway runners and sets. Bundle several in a single visit with one free quote by size.",
-    "One rug in the living room, another in the family room, runners in two halls, and a spare rolled up in the basement. It adds up fast.",
-    [
-      ["Make a rug inventory", "Lay a tape along each one and note the size, the fibre and the room. Label them A, B, C. Most polypropylene and polyester rugs can be grouped together, which makes the visit efficient. Wool, cotton and hand-woven ones go on a separate list for individual checks.", "Unroll the one in the basement before we arrive. Let it air for a day and look for damp spots, moth damage or an odour. It might need a different approach, or a decision on whether to keep it."],
-      ["Rugs used for prayer or family occasions", "If a rug has religious or family meaning, tell us how you would like it handled and where it may be placed. We are glad to follow your wishes. Velvet-pile and silk-type pieces are often delicate, so those are assessed on their own and may be better with gentle dry care."],
-    ],
-    ["Lettered list with sizes and fibres", "Pieces with special handling wishes", "Rugs that have been in storage"],
-    [
-      ["Can you clean several rugs in one visit?", "Yes, provided there is space to clean and dry them. A garage in mild weather or an open basement floor can work well."],
-      ["Are machine-made rugs safe to clean?", "Most synthetic ones are. We still test the dyes, as some inexpensive prints can run."],
-    ],
-  ],
-  toronto: [
-    "Toronto area rug cleaning for condos, lofts and semis. Moths, small spaces and tight access considered up front. Photo-based quotes are free.",
-    "Wool rugs and old city houses have one mutual acquaintance: the clothes moth. Check beneath the sofa before you check anything else.",
-    [
-      ["A quick moth inspection", "Look where nobody walks: under furniture, behind doors, along the wall. Signs include bare patches, gritty specks in the same colour as the rug, and small white cases. Adult moths flutter low and avoid light, so you may never see one.", "If you find evidence, isolate the rug, vacuum both sides outdoors and throw the bag away. Pest treatment comes first. Cleaning afterwards removes the food residue that attracts larvae, but it is not an extermination service."],
-      ["Space to work in a small home", "To clean a five-by-eight rug well, we need clear floor about as big as the rug again. In a narrow semi in Riverdale, that might be the kitchen. In a condo, the hallway outside is not an option. Tell us what you can clear, and be frank if the answer is very little, so we can plan or suggest another route."],
-    ],
-    ["Size of the rug, and the clear floor you have", "Any sign of moths", "Unloading spot and stairs or elevator"],
-    [
-      ["Can you clean a rug if I have moths?", "Treat the infestation first with a pest professional. After that, we can assess the rug for cleaning. Let us know, so our equipment does not carry anything to the next home."],
-      ["Do you pick up rugs in Toronto?", "No, we clean on site. A local rug-washing plant with pickup may suit you better for fine or very large pieces."],
-    ],
-  ],
-  milton: [
-    "Playroom and nursery area rug cleaning in Milton. Play dough, slime, glitter and food explained, with a free quote by rug size and material.",
-    "Glitter is forever. Nearly everything else on a playroom rug is negotiable.",
-    [
-      ["A field guide to playroom stains", "Play dough: let it dry hard, break it up, then vacuum. Slime: freeze it with an ice pack in a bag and lift it off. Washable paint: blot with cool water. Glue: depends on the type, so keep the bottle. Glitter: vacuum, tape, accept.", "Please avoid coloured or oxygen-based sprays on patterned rugs. They can lift the print along with the stain. Most children's rugs are printed, with colour only on the surface."],
-      ["Foam mats, rugs and what is between", "Some Milton families put a thin rug over interlocking foam tiles. It is comfortable, but moisture from a spilled cup can sit in between with no way out. Lift it now and then. If the underside smells, let both parts dry separately before cleaning the rug. A breathable felt pad is a better partner for carpeted or wooden floors."],
-    ],
-    ["Printed, tufted or woven design", "Mystery stains, with your best guess", "What the rug sits on"],
-    [
-      ["Is it cheaper to replace a kids' rug?", "For small printed ones, it often is. For larger or better-quality rugs, cleaning usually makes sense. Tell us the size and what you paid, and we will be frank."],
-      ["When can children play on it again?", "When the pile and the backing are both dry. Lift a corner and feel beneath it before bringing the toys back."],
     ],
   ],
   "st-catharines": [
@@ -183,6 +170,45 @@ export const areaRugCleaning: LocalEntries = {
       ["Will you recommend a rug specialist?", "We will explain what to look for and the questions to ask. The decision on who to trust with it is yours."],
     ],
   ],
+  lincoln: [
+    "Area rug cleaning in Lincoln for village homes and farmhouses with wood floors. Synthetic rugs from $39 to $179. Wool and silk assessed first.",
+    "Many Lincoln homes have wood or tile floors with area rugs on top. In older houses, those rugs protect floors that would be hard to replace.",
+    [
+      ["Protecting original floors", "A rug on an original wood floor stops grit from scratching the finish. But a gritty rug can also wear the floor if it shifts. Vacuuming both sides of smaller rugs helps, and a non-slip pad keeps a rug in place.", "We clean suitable rugs on-site and protect the floor while the rug dries."],
+      ["Synthetic and wool rugs", "Our rug prices apply to suitable synthetic rugs cleaned on-site, from $39 for a runner to $179 for a rug up to 10 × 14 ft. Wool, silk and Persian rugs need an individual assessment. Send photos of the front, the back and the label."],
+    ],
+    ["Size of each rug", "Fibre and label details", "Floor type underneath"],
+    [
+      ["How do I know if my rug is wool?", "Check the label first. Wool feels springy and slightly coarse. If you are unsure, send a photo of the back."],
+      ["Do you clean rugs with fringe?", "Yes. Fringe is often cotton and may need extra care, especially if it has yellowed."],
+    ],
+  ],
+  welland: [
+    "Area rug cleaning in Welland for synthetic rugs over hardwood, laminate and tile. Rugs up to 5 × 8 ft. $69, up to 9 × 12 ft. $139.",
+    "Welland homes that have pulled up their old carpet usually put a rug back down somewhere. Those rugs take more wear than you would think.",
+    [
+      ["When carpet comes up, rugs go down", "A renovation often swaps wall-to-wall carpet for click laminate or luxury vinyl plank, then adds a rug to soften the room. Those floors are tough on top but sensitive at the seams, where water can swell the core. A rug pad with a rubber grip can also leave marks on some vinyl finishes. Check the flooring maker's advice before choosing a pad.", "Because the floor is waterproof only on its face, we treat the area under the rug with care and keep moisture away from the seams."],
+      ["Tell us how the rug is used", "A rug under a dining table collects food spills and chair-leg dents. One in a teenager's room gets drinks and makeup. One by the patio door gets tracked-in yard soil. Knowing which it is helps us choose the right pre-treatment, and it lets us be honest about which marks may stay."],
+    ],
+    ["Width and length of each rug", "Which room it lives in", "Laminate, vinyl plank, tile or wood underneath"],
+    [
+      ["Can a rug stain my new floor?", "A wet rug with an unstable dye can transfer colour. We test the dye first and keep the rug off the floor until it is dry enough."],
+      ["Are chair-leg dents permanent?", "Many rise again with cleaning and grooming, but dense, long-standing dents in synthetic pile may not fully recover."],
+    ],
+  ],
+  "fort-erie": [
+    "Area rug cleaning in Fort Erie for sandy entry rugs, runners and living room rugs. Runners $39, rugs up to 8 × 10 ft. $109. Cleaned on-site.",
+    "In a Crystal Beach home, the entry rug works harder than any other floor covering. It catches sand, water and salt from one season to the next.",
+    [
+      ["Beach sand is a cutting tool", "Lake Erie sand is fine and sharp. It slips between the tufts and settles at the base, where every footstep grinds it against the fibres. That is why a beach-house rug can look worn long before its age. A thorough dry vacuum, done slowly in two directions, removes more than one quick pass.", "On a cleaning visit we remove as much dry soil as we can before any moisture goes on, because wet sand turns to mud inside the pile."],
+      ["Cottages and seasonal homes", "If a rug sat in a closed cottage all winter, check it for a damp or musty smell before summer guests arrive. Air it out on a dry day first. If a smell lingers, tell us when you book, and mention whether the rug ever got wet from a leak or a flooded entry."],
+    ],
+    ["Width and length of each rug", "Sand, salt or a musty smell", "Whether it is a year-round or seasonal home"],
+    [
+      ["Can you clean a rug that got wet and smells?", "Often, if the backing is still sound. If it stayed wet for a long time, the backing may be damaged, and we will tell you before cleaning."],
+      ["Do you clean outdoor rugs?", "Tell us the size and material. Many polypropylene outdoor rugs are easier to hose down and dry in the sun yourself."],
+    ],
+  ],
   kitchener: [
     "Area rug cleaning in Kitchener for rugs on carpet, on concrete and on heated floors. Prevent dye transfer and ripples. Free quotes by size and fibre.",
     "A rug on top of carpet looks cosy and behaves badly. It creeps, it ripples and, now and then, it leaves its colours behind.",
@@ -205,7 +231,7 @@ export const areaRugCleaning: LocalEntries = {
     ],
     ["Size, fibre and rough age", "Your answers to the three questions", "Whether other items could share the visit"],
     [
-      ["Will you quote a small rug on its own?", "We can, but a small rug alone may not justify a trip from Hamilton. Combine it with a couch, a mattress or a neighbour's request and it makes more sense."],
+      ["Will you clean a small rug on its own?", "Every visit has a $129 minimum, and a small rug is $39 to $69. Combine it with a couch, a mattress or another rug to make full use of the visit."],
       ["Can residence room rugs be cleaned on campus?", "Access rules make that difficult. Off-campus apartments and houses are much simpler for us to visit."],
     ],
   ],
