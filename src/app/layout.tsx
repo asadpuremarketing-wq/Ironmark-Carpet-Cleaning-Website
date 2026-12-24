@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/ui";
 import { areas, areasByRegion } from "@/content/areas";
 import { getLocalPage } from "@/content/local";
 import { serviceLinks } from "@/content/services";
+import { gtmHeadScript } from "@/lib/analytics";
 import { localBusinessSchema, websiteSchema } from "@/lib/schema";
 import { business } from "@/lib/site";
 
@@ -39,6 +40,10 @@ const navRegions = areasByRegion.map((r) => ({
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-CA" data-scroll-behavior="smooth" className={`${manrope.variable} ${inter.variable} scroll-smooth antialiased`}>
+      <head>
+        {/* Google Tag Manager: the only install, shared by every page. Sets consent defaults, then loads gtm.js. */}
+        <script id="gtm-head" dangerouslySetInnerHTML={{ __html: gtmHeadScript }} />
+      </head>
       <body className="flex min-h-dvh flex-col">
         <a href="#main" className="sr-only z-[60] rounded-full bg-white px-5 py-3 font-bold text-navy-900 focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
           Skip to main content

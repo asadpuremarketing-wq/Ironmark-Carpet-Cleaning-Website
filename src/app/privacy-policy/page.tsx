@@ -17,7 +17,7 @@ export default function PrivacyPage() {
       title="Privacy Policy"
       path="/privacy-policy"
       text="What we collect, why we collect it, and the choices you have."
-      updated="December 19, 2026"
+      updated="December 24, 2026"
       sections={[
         { id: "collect", title: "Information we collect", body: (
           <>
@@ -48,7 +48,7 @@ export default function PrivacyPage() {
         ) },
         { id: "cookies", title: "Cookies and analytics", body: (
           <>
-            <p>The site works without analytics cookies. Where analytics or advertising tools are in use, such as Google Analytics, Google Ads or the Meta Pixel, they load only after you select Accept in the cookie notice. If you decline, they do not load.</p>
+            <p>The site works without analytics cookies. We use Google Tag Manager on every page to manage tools such as Google Analytics, Google Ads and the Meta Pixel. It runs with Google Consent Mode, which tells these tools not to use analytics or advertising cookies until you select Accept in the cookie notice. Before you choose, or if you decline, Google tools may send limited signals without cookies, such as that a page was viewed.</p>
             <p>Your choice is saved in your browser. When these tools are in use, you can change it at any time with the Cookie Settings link at the bottom of each page.</p>
           </>
         ) },

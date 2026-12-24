@@ -1,9 +1,12 @@
 /**
- * Analytics configuration and event helper. Nothing loads unless an ID is set
- * in the environment AND the visitor has accepted analytics cookies.
+ * Analytics configuration and event helper. Google Tag Manager is installed once
+ * in the root layout <head>, with Consent Mode defaulting to denied: analytics and
+ * ad storage are granted only after the visitor selects Accept. The direct GA4,
+ * Ads and Meta tags are not used while GTM is set (configure those inside GTM).
  */
 export const analyticsConfig = {
-  gtmId: process.env.NEXT_PUBLIC_GTM_ID || "",
+  // Public container ID (not a secret). Installed once, in the root layout <head>.
+  gtmId: process.env.NEXT_PUBLIC_GTM_ID || "GTM-PRPL9R5W",
   ga4Id: process.env.NEXT_PUBLIC_GA4_ID || "",
   adsId: process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || "",
   adsLabels: {
@@ -84,5 +87,25 @@ export function writeConsent(value: Consent) {
   } catch {
     /* storage unavailable: treat as no choice made */
   }
+  if (value) window.gtag?.("consent", "update", consentState(value));
   window.dispatchEvent(new Event(CONSENT_EVENT));
 }
+
+/** Google Consent Mode v2 signals for a visitor's choice. */
+export function consentState(value: "granted" | "denied") {
+  return { ad_storage: value, ad_user_data: value, ad_personalization: value, analytics_storage: value };
+}
+
+/**
+ * Runs in <head> before GTM: everything starts denied, then a saved "Accept"
+ * from an earlier visit is restored so returning visitors are not asked again.
+ */
+export const gtmHeadScript = [
+  "window.dataLayer = window.dataLayer || [];",
+  "function gtag(){dataLayer.push(arguments);}",
+  `gtag('consent', 'default', ${JSON.stringify({ ...consentState("denied"), wait_for_update: 500 })});`,
+  `try { if (localStorage.getItem(${JSON.stringify(CONSENT_KEY)}) === 'granted') gtag('consent', 'update', ${JSON.stringify(consentState("granted"))}); } catch (e) {}`,
+  "gtag('js', new Date());",
+  // Standard GTM loader: starts the container only after the consent defaults above.
+  `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',${JSON.stringify(analyticsConfig.gtmId)});`,
+].join("\n");
